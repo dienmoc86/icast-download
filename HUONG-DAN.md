@@ -290,7 +290,7 @@ Gemini là AI khuyên dùng của iCast: viết kịch bản, xem ảnh và vide
 
 ### AI chạy trên máy là gì, có nên tải không?
 
-Đây là module tải thêm, không bắt buộc: mô hình Qwen3.5 chạy ngay trên Mac chip Apple, không cần mạng. Tải ở Cài đặt, mục Mô hình AI chạy trên máy, khoảng 6,2 GB cho máy 16 GB RAM, bản 4B khoảng 3,2 GB cho máy 8 GB. Văn của Gemini hay hơn nên Gemini vẫn là lựa chọn khuyên dùng; AI trên máy viết thay khi Gemini hết lượt, mất mạng hoặc chưa có khoá. Không nghe được âm thanh. Khi chạy chiếm vài GB RAM và tự tắt sau 10 phút không dùng.
+Module AI chạy trên máy (mô hình Qwen3.5 viết không cần mạng) hiện chỉ có ở bản cho máy Mac, bản Windows chưa có. Trên Windows iCast viết kịch bản bằng Gemini miễn phí: thêm vài khoá Gemini hoặc tài khoản Google để không bị hết lượt. Xem khoá chạy tốt không ở Cài đặt, Kiểm tra hệ thống.
 
 ### Workflow có những khối nào, chỉnh tham số ở đâu?
 

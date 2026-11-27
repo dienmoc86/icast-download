@@ -12,7 +12,7 @@ lồng tiếng Việt, hình ảnh và phụ đề. Dữ liệu của bạn nằ
 | **Mac chip Intel** (macOS 12 trở lên) | **[iCast-Pro-Mac-Intel.dmg](https://github.com/dienmoc86/icast-download/releases/download/v1.3.0/iCast-Pro-Mac-Intel.dmg)** (43 MB) — hoặc bản [.zip](https://github.com/dienmoc86/icast-download/releases/download/v1.3.0/iCast-Pro-Mac-Intel.zip) |
 | Mac chip Apple (M1, M2, M3…) | Bản ở trang này **không chạy** trên chip Apple — hỏi người gửi iCast Pro cho bạn để lấy bản dành cho chip Apple. |
 
-Bản Mac hiện có: **1.3.0** (26/11/2026) — [bản phát hành và mã kiểm tra SHA-256](https://github.com/dienmoc86/icast-download/releases/tag/v1.3.0). Bản Windows đã lên 1.5.1; bản Mac 1.5.1 sẽ cập nhật ở đây sau.
+Bản Mac hiện có: **1.3.0** (26/11/2026) — [bản phát hành và mã kiểm tra SHA-256](https://github.com/dienmoc86/icast-download/releases/tag/v1.3.0). Bản Windows đã lên 1.5.2; bản Mac mới sẽ cập nhật ở đây sau.
 
 > **Máy mình chip gì?** Bấm biểu tượng quả táo ở góc trái trên màn hình → **Giới thiệu về máy Mac này**
 > (About This Mac). Có dòng **Chip: Apple M…** là chip Apple; dòng **Bộ xử lý: … Intel …** là chip Intel.

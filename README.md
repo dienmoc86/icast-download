@@ -10,7 +10,7 @@ Google Flow** của chính bạn, nhiều tài khoản chạy cùng lúc. Phần
 
 | Máy của bạn | Tải bộ cài |
 |---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.5.1** |
+| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.5.2** |
 | 🍏 **Mac chip Intel** (macOS 12 trở lên) | [**⬇️ Tải iCast Pro cho Mac Intel**](https://github.com/dienmoc86/icast-download/releases/download/v1.3.0/iCast-Pro-Mac-Intel.dmg) · .dmg · 43 MB · bản 1.3.0 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 | Mac chip Apple (M1, M2, M3…) | Chưa có ở trang này — hỏi người gửi iCast Pro cho bạn. |
 
@@ -57,8 +57,11 @@ trên màn hình Kích hoạt của **chính máy này**. Hạn dùng xem ở *C
 
 Trong app có trang **Hướng dẫn** (thanh bên trái) giải thích từng xưởng và câu hỏi thường gặp.
 
-## Có gì mới ở bản 1.5.1 (27/11/2026)
+## Có gì mới ở bản 1.5.2 (27/11/2026)
 
+- **Hướng dẫn đúng cho máy Windows** (1.5.2) — trang *Hướng dẫn*, thông báo lỗi và phím tắt trong iCast giờ nói đúng cách
+  dùng trên Windows: mở bằng biểu tượng iCast, tắt ở menu Start, phím Ctrl, dữ liệu ở `%LOCALAPPDATA%\iCast`, cập nhật bằng
+  cách cài đè.
 - **Muse chạy nhiều tài khoản cùng lúc** — mỗi tài khoản Muse một cửa sổ Chrome riêng, chọn 1–6 luồng: 3 tài khoản làm 3 video
   cùng lúc. Hàng đợi Muse Studio và Xưởng Skill nhanh gấp mấy lần, cảnh nối nhau vẫn đúng thứ tự.
 - **Proxy riêng cho từng tài khoản Muse** — mỗi tài khoản một IP (HTTP / SOCKS5, có nút kiểm tra IP), hoặc theo proxy chung,
