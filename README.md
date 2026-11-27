@@ -1,91 +1,136 @@
-# iCast Pro — tải về cho máy Mac
+# iCast Pro — xưởng làm video AI tiếng Việt
 
-iCast Pro là xưởng làm video AI chạy ngay trên máy Mac của bạn: biến truyện, bài viết, ý tưởng thành video có
-lồng tiếng Việt, hình ảnh và phụ đề. Dữ liệu của bạn nằm trên máy của bạn.
+iCast Pro biến một câu ý tưởng, một bài báo hay cả cuốn truyện thành **video hoàn chỉnh**: AI viết kịch bản, vẽ hình,
+đọc giọng Việt, thêm phụ đề và nhạc nền. Làm thêm được video và ảnh hàng loạt bằng **tài khoản Muse** và **tài khoản
+Google Flow** của chính bạn, nhiều tài khoản chạy cùng lúc. Phần mềm chạy ngay trên máy bạn, **miễn phí**.
+
+![Trang Tổng quan của iCast Pro](anh/tong-quan.jpg)
 
 ## ⬇️ Tải về
 
-| Máy của bạn | Tải |
+| Máy của bạn | Tải bộ cài |
 |---|---|
-| **Mac chip Intel** (macOS 12 trở lên) | **[iCast-Pro-Mac-Intel.dmg](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Mac-Intel.dmg)** (43 MB) — hoặc bản [.zip](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Mac-Intel.zip) |
-| Mac chip Apple (M1, M2, M3…) | Bản ở trang này **không chạy** trên chip Apple — hỏi người gửi iCast Pro cho bạn để lấy bản dành cho chip Apple. |
+| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.5.1** |
+| 🍏 **Mac chip Intel** (macOS 12 trở lên) | [**⬇️ Tải iCast Pro cho Mac Intel**](https://github.com/dienmoc86/icast-download/releases/download/v1.3.0/iCast-Pro-Mac-Intel.dmg) · .dmg · 43 MB · bản 1.3.0 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
+| Mac chip Apple (M1, M2, M3…) | Chưa có ở trang này — hỏi người gửi iCast Pro cho bạn. |
 
-Bản mới nhất: **1.3.0** (26/11/2026) — [xem các bản phát hành và mã kiểm tra SHA-256](https://github.com/dienmoc86/icast-download/releases).
+📖 **Hướng dẫn dùng từng xưởng:** [HUONG-DAN.md](HUONG-DAN.md) · Bản Word để in: tải `Huong-dan-su-dung-iCast-Windows.docx` ở mục
+[Releases](https://github.com/dienmoc86/icast-download/releases/latest).
+Mọi phiên bản, ghi chú thay đổi và mã kiểm tra SHA-256: mục [Releases](https://github.com/dienmoc86/icast-download/releases).
 
-> **Máy mình chip gì?** Bấm biểu tượng quả táo ở góc trái trên màn hình → **Giới thiệu về máy Mac này**
-> (About This Mac). Có dòng **Chip: Apple M…** là chip Apple; dòng **Bộ xử lý: … Intel …** là chip Intel.
+**Máy Windows cần có:** Windows 10/11 64-bit, ổ đĩa trống khoảng 4 GB, có Internet. Không cần cài Python, Node hay FFmpeg —
+bộ cài đã gói sẵn tất cả. Dùng Muse / Google Flow thì cần thêm [Google Chrome](https://www.google.com/chrome/) và nên có RAM 8 GB
+trở lên (mỗi tài khoản chạy cùng lúc là một cửa sổ Chrome).
 
-## Yêu cầu
+## Cài đặt trên Windows
 
-- Mac chip Intel, macOS 12 (Monterey) trở lên. Riêng AI viết chạy ngay trên máy (Qwen) cần macOS 13.3 trở lên.
-- Ổ đĩa còn trống khoảng 3 GB (cần thêm chỗ nếu tải các mô hình AI chạy trên máy).
-- Có Internet (để cài lần đầu và dùng các dịch vụ AI).
-- Tài khoản máy Mac có quyền quản trị (Administrator): trình cài có thể hỏi mật khẩu máy.
-
-## Cài đặt (một lần, khoảng 10–30 phút)
-
-1. Bấm đúp file **iCast-Pro-Mac-Intel.dmg** vừa tải, rồi **kéo cả thư mục "iCast Pro"** vào biểu tượng
-   **Applications** bên cạnh. Đừng cài ngay trong cửa sổ .dmg.
-2. Mở **Applications → iCast Pro**, bấm đúp **"Cài đặt iCast Pro.app"**.
-3. Nếu macOS báo không mở được vì "nhà phát triển không xác định" hoặc "Apple không thể kiểm tra…",
-   làm một trong hai cách:
-   - **Cách 1:** bấm chuột phải (hoặc giữ Control rồi bấm) vào "Cài đặt iCast Pro.app" → **Mở (Open)** →
-     bấm **Mở** lần nữa.
-   - **Cách 2** (macOS 15 trở lên thường phải dùng cách này): **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**
-     → kéo xuống dưới cùng, bấm **"Vẫn mở" (Open Anyway)** → nhập mật khẩu máy → **Mở**.
-     macOS 12: **Tuỳ chọn hệ thống → Bảo mật & Quyền riêng tư → Cài đặt chung → "Vẫn mở"**.
-4. Nếu macOS hỏi "Cài đặt iCast Pro" muốn điều khiển "Terminal" → bấm **OK**.
-5. Một cửa sổ Terminal (toàn chữ) hiện ra và tự cài mọi thứ. **Đừng đóng** cho tới khi thấy chữ **HOÀN TẤT**.
-   - Khi hỏi mật khẩu (Password): gõ **mật khẩu đăng nhập máy Mac** rồi bấm Enter. Lúc gõ **không hiện ký tự
-     nào** — đó là bình thường.
-   - Thấy dòng "Press RETURN/ENTER to continue" thì bấm Enter.
-   - Có lúc vài phút không hiện gì — máy vẫn đang tải, cứ chờ.
-6. Thấy **HOÀN TẤT**, bấm Enter để mở iCast Pro.
+1. Bấm đúp file **iCast-Pro-Setup.exe** vừa tải. Bộ cài toàn tiếng Việt, **không cần quyền quản trị**.
+2. Nếu Windows hiện bảng xanh *"Windows đã bảo vệ máy tính của bạn"* (SmartScreen): bấm **Thông tin bổ sung** → **Vẫn chạy**
+   (bản tiếng Anh: **More info** → **Run anyway**). Đây là cảnh báo bình thường với phần mềm mới.
+3. Bấm **Tiếp tục** qua các trang (có thể chọn ổ đĩa cài và tích *Tạo biểu tượng iCast ngoài màn hình*) → **Cài đặt**, chờ vài
+   phút.
+4. Bấm **Hoàn tất** — iCast tự mở. Lần sau mở bằng biểu tượng **iCast** ngoài màn hình hoặc gõ "iCast" ở menu Start.
+5. **Tắt hẳn:** menu Start → **Tắt iCast**. Đóng cửa sổ thì iCast vẫn chạy ngầm để làm nốt video đang dựng.
 
 ## Kích hoạt (một lần cho mỗi máy — miễn phí)
 
 iCast Pro miễn phí, key kích hoạt cũng miễn phí. Nếu có ai thu tiền bạn để cài iCast Pro thì đó không phải là tác giả.
 
-1. Lần đầu mở, iCast Pro hiện màn hình **Kích hoạt iCast Pro** có **mã máy** của bạn. Bấm **"Mở bot @Kichhoatkey_bot"**:
-   Telegram mở bot với mã máy điền sẵn.
-2. Trong Telegram bấm **"Yêu cầu kích hoạt"**, trả lời câu xác minh của bot, rồi chờ tác giả duyệt.
-3. Bot gửi **key kích hoạt** ngay trong Telegram — chép key, dán vào iCast Pro rồi bấm **Kích hoạt**.
+1. Lần đầu mở, iCast hiện màn hình **Kích hoạt** có **mã máy** của bạn. Bấm **Mở bot @Kichhoatkey_bot**: Telegram mở bot với
+   mã máy điền sẵn. (Hoặc bấm **Chép** rồi tự gửi mã máy cho [@Kichhoatkey_bot](https://t.me/Kichhoatkey_bot).)
+2. Trong Telegram bấm **Yêu cầu kích hoạt**, trả lời câu xác minh của bot, rồi chờ tác giả duyệt.
+3. Bot gửi **key kích hoạt** ngay trong Telegram — chép key, dán vào iCast rồi bấm **Kích hoạt**.
 
-Cài lại hay cập nhật iCast Pro trên cùng máy **không cần** key mới.
+Cài lại hay cập nhật iCast trên cùng máy **không cần** key mới. Báo *"Key dành cho máy khác"*: gửi cho bot mã máy đang hiện
+trên màn hình Kích hoạt của **chính máy này**. Hạn dùng xem ở *Cài đặt → Bản quyền iCast*.
 
-## Lần đầu dùng: khoá Gemini miễn phí
+## Bắt đầu trong 3 bước
 
-iCast Pro hướng dẫn ngay trên màn hình: vào <https://aistudio.google.com/apikey>, đăng nhập Google, bấm
-**Create API key**, sao chép khoá rồi dán vào iCast Pro. Khoá chỉ lưu trên máy bạn — đừng gửi cho ai.
+1. **Lấy khoá Gemini miễn phí** (khoảng 1 phút) — màn hình *Thiết lập nhanh* dẫn từng bước: vào
+   [aistudio.google.com/apikey](https://aistudio.google.com/apikey), đăng nhập Google, bấm **Create API key**, chép khoá dán
+   vào iCast. Chỉ một khoá này là chạy được trọn bộ: AI viết kịch bản, giọng đọc, ảnh, phụ đề, nhạc nền. Khoá chỉ lưu trên máy
+   bạn — đừng gửi cho ai.
+2. **Làm video đầu tiên** — ở trang *Tổng quan* gõ ý tưởng vào ô *"Hôm nay bạn muốn làm video gì?"* rồi bấm **Tạo video**.
+   Khoảng 3–5 phút sau là có video để xem và tải về.
+3. **Thêm tài khoản** (tuỳ chọn) — *Tài khoản & kết nối → Kho tài khoản AI*: thêm tài khoản Muse, tài khoản Google Flow để
+   làm video AI chuyển động thật mà không tốn tiền API.
 
-## Dùng hằng ngày
+Trong app có trang **Hướng dẫn** (thanh bên trái) giải thích từng xưởng và câu hỏi thường gặp.
 
-- **Mở:** bấm đúp **iCast Pro.app** (nên kéo nó xuống thanh Dock).
-- **Tắt hẳn:** bấm đúp **Tắt iCast Pro.app**. Đóng cửa sổ thì iCast Pro vẫn chạy ngầm để làm nốt video đang dựng.
-- **Mô hình AI chạy trên máy** (giọng đọc VieNeu, chép lời, xoá nền, AI viết): vào **Cài đặt → Mô hình AI chạy
-  trên máy**; mỗi mô hình tự tải khi dùng lần đầu.
+## Có gì mới ở bản 1.5.1 (27/11/2026)
+
+- **Muse chạy nhiều tài khoản cùng lúc** — mỗi tài khoản Muse một cửa sổ Chrome riêng, chọn 1–6 luồng: 3 tài khoản làm 3 video
+  cùng lúc. Hàng đợi Muse Studio và Xưởng Skill nhanh gấp mấy lần, cảnh nối nhau vẫn đúng thứ tự.
+- **Proxy riêng cho từng tài khoản Muse** — mỗi tài khoản một IP (HTTP / SOCKS5, có nút kiểm tra IP), hoặc theo proxy chung,
+  hoặc không dùng proxy.
+- **Thẻ ảnh đặt tên & tự thử lại** — đặt tên cho ảnh tham chiếu rồi gõ `@luna` (gõ `@` là hiện gợi ý, thẻ sai báo đỏ). Muse báo
+  lỗi dịch vụ thì iCast tự thử lại 2 lần.
+- **Làm ảnh + video bằng tài khoản Google Flow** (từ bản 1.5.0) — biến mô tả hoặc ảnh thành clip có tiếng bằng tín dụng của chính
+  tài khoản Google. Nhiều tài khoản tự xoay vòng, hết tín dụng tự chuyển tài khoản; mỗi tài khoản làm 2–4 clip cùng lúc.
+- **Google Flow dùng được ở mọi xưởng** — chọn Google Flow ở ô *AI tạo hình* và *Model quay phim*.
+- **Tạo clip Veo** bằng tài khoản Google hoặc khoá Gemini, báo trước số tín dụng sẽ dùng (720p khoảng 3 tín dụng mỗi giây).
+
+## iCast làm được gì
+
+### Muse Studio — video & ảnh giữ nguyên nhân vật
+
+20 phong cách, mỗi dòng prompt ra một video; gắn ảnh nhân vật / sản phẩm bằng thẻ `@image1` hoặc tên tự đặt (`@luna`) để giữ đúng
+mặt, đúng sản phẩm. **Xưởng Skill** viết kịch bản dài 8–20 phút theo skill bạn nạp, duyệt từng ảnh rồi mới làm video, cuối cùng
+dựng phim có lời kể. Nhiều tài khoản Muse chạy song song, hết lượt tự chuyển tài khoản.
+
+![Muse Studio](anh/muse-studio.jpg)
+
+### Google Flow — ảnh + video hàng loạt bằng tài khoản Google
+
+Ảnh Nano Banana giữ người mẫu / sản phẩm theo ảnh tham chiếu, rồi biến ảnh thành clip có tiếng bằng tín dụng của tài khoản
+Google. Tải cả lô thành ZIP hoặc chép thẳng vào thư mục trên máy.
+
+![Google Flow](anh/google-flow.jpg)
+
+### Tạo video hàng loạt
+
+Mỗi dòng ý tưởng ra một video hoàn chỉnh (dọc 9:16, ngang 16:9, vuông 1:1): kịch bản, giọng đọc, hình, phụ đề, nhạc. Hàng đợi
+chạy nền, video lỗi bấm một nút là làm lại cả loạt.
+
+![Tạo video hàng loạt](anh/hang-loat.jpg)
+
+### Workflow — phim nhân vật kéo thả
+
+Nối các khối Nhân vật · Cảnh · Giọng đọc · Nhạc nền · Phụ đề · Ghép video trên bảng: nhân vật cử động, tự nói thoại, giữ mặt qua
+mọi cảnh. Chọn cách quay mỗi cảnh: Google Flow, Muse, Hugging Face (miễn phí) hoặc model trả phí.
+
+![Workflow](anh/workflow.jpg)
+
+### Và còn nữa
+
+Video bán hàng từ link Shopee / TikTok Shop · Truyện thành video theo chương · Kênh tự chạy (tự nghĩ ý tưởng, tự làm, tự đăng
+đúng giờ) · Xưởng tự động · Đạo diễn AI · Phật pháp & Đạo lý · Khớp khẩu hình / MV ca sĩ AI · Lồng tiếng video · Sóng nhạc
+Podcast · Audio Lab & phụ đề · Giọng đọc 70+ ngôn ngữ · Tạo ảnh AI · Thư viện nhân vật. Chi tiết từng xưởng:
+[HUONG-DAN.md](HUONG-DAN.md).
 
 ## Cập nhật bản mới
 
-Dữ liệu nằm **ngoài** thư mục iCast Pro (`~/Library/Application Support/iCast`), nên cập nhật không mất video,
-dự án, khoá hay key kích hoạt:
-
-1. Bấm đúp **Tắt iCast Pro.app**.
-2. Tải bản mới ở trang này, mở file .dmg, kéo thư mục **iCast Pro** vào **đúng chỗ cũ** (Applications), bấm
-   **Thay thế (Replace)**.
-3. Bấm đúp **Cài đặt iCast Pro.app** trong thư mục vừa thay — lần này nhanh hơn lần đầu.
-4. Mở **iCast Pro.app**.
-
-Muốn chắc ăn: trước khi cập nhật, vào **Cài đặt → Dữ liệu & sao lưu → "Sao lưu ngay"**.
+Tải bộ cài mới ở trên rồi **cài đè** lên bản cũ — bộ cài tự tắt iCast đang chạy. Video, dự án, khoá, tài khoản và key kích hoạt
+được giữ nguyên (dữ liệu nằm ở `%LOCALAPPDATA%\iCast\storage`, ngoài thư mục cài đặt). Muốn chắc ăn: trước khi cập nhật vào
+*Cài đặt → Dữ liệu & sao lưu → Sao lưu ngay*.
 
 ## Gặp lỗi?
 
-- Cách sửa hiệu quả nhất: bấm đúp lại **Cài đặt iCast Pro.app**. Trình cài chỉ làm phần còn thiếu, **không xoá**
-  dữ liệu của bạn.
-- iCast Pro không mở hoặc ra trang trắng: bấm **Tắt iCast Pro.app**, đợi vài giây rồi mở lại **iCast Pro.app**.
-- Báo "key dành cho máy khác": gửi cho bot mã máy đang hiện trên màn hình Kích hoạt của **chính máy này**.
-- Cần người xem giúp: trong iCast Pro vào **Cài đặt → Dữ liệu & sao lưu → "Xuất gói hỗ trợ"**, rồi gửi file
-  `iCast-ho-tro-….zip` (trong thư mục Tải về) cho người đã gửi iCast Pro cho bạn. Khoá trong đó đã được che.
+- **Mở iCast chờ hơi lâu:** lần đầu (hoặc sau cập nhật) cần vài chục giây để chuẩn bị, các lần sau chỉ vài giây.
+- **Cửa sổ iCast không tự mở:** mở Edge hoặc Chrome, vào địa chỉ `http://localhost:3000`.
+- **Gỡ cài đặt:** *Settings → Apps* → tìm **iCast Pro** → *Uninstall*. Video và dữ liệu của bạn vẫn được giữ lại.
+- **Cần người xem giúp:** *Cài đặt → Dữ liệu & sao lưu → Xuất gói hỗ trợ*, rồi gửi file `.zip` đó cho tác giả (khoá trong đó đã
+  được che). Thanh **Nhật ký** ở đáy màn hình ghi mọi việc iCast đang làm — bấm *Sao chép* khi cần báo lỗi.
 
-Hướng dẫn đầy đủ nằm trong file **HƯỚNG DẪN CÀI ĐẶT.txt** ngay trong bộ cài. Danh sách thư viện mã nguồn mở
-và mô hình AI iCast Pro dùng (kèm giấy phép) nằm trong file **THIRD_PARTY_NOTICES.md** trong bộ cài.
+## Tác giả
+
+**Mr. Điện** — góp ý, báo lỗi, muốn thêm tính năng: nhắn qua [Facebook](https://www.facebook.com/dienmoc86) ·
+Kênh [YouTube](https://www.youtube.com/@aiconnhangheo)
+
+Thấy iCast hữu ích thì bấm **Cà phê** ở thanh bên trái trong app để ủng hộ tác giả.
+
+---
+
+Repo này chỉ chứa bộ cài và hướng dẫn, không có mã nguồn. iCast Pro là phần mềm độc lập, không liên kết với Muse, Meta hay
+Google; bạn tự chịu trách nhiệm tuân thủ điều khoản của các dịch vụ đó và chỉ dùng ảnh, video mà bạn có quyền sử dụng. Danh sách
+thư viện mã nguồn mở và mô hình AI iCast dùng (kèm giấy phép) nằm trong file **THIRD_PARTY_NOTICES.md** trong thư mục cài đặt.

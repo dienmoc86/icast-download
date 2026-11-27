@@ -1,0 +1,329 @@
+# Hướng dẫn dùng iCast Pro
+
+[← Về trang tải iCast Pro](README.md) · Cài đặt & kích hoạt trên Windows: xem [README](README.md#cài-đặt-trên-windows) · Mac chip Intel: [HUONG-DAN-MAC.md](HUONG-DAN-MAC.md)
+
+Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái). Mỗi xưởng có: dùng khi nào, các bước, và mẹo.
+
+## Mục lục
+
+- [Muse Studio](#muse-studio)
+- [Google Flow](#google-flow)
+- [Tạo clip Veo](#tạo-clip-veo)
+- [Tạo video hàng loạt](#tạo-video-hàng-loạt)
+- [Video bán hàng](#video-bán-hàng)
+- [Workflow](#workflow)
+- [Truyện thành video](#truyện-thành-video)
+- [Xưởng tự động](#xưởng-tự-động)
+- [Đạo diễn AI](#đạo-diễn-ai)
+- [Phật pháp & Đạo lý](#phật-pháp--đạo-lý)
+- [Khớp khẩu hình](#khớp-khẩu-hình)
+- [Lồng tiếng video](#lồng-tiếng-video)
+- [Tạo ảnh AI](#tạo-ảnh-ai)
+- [Nhân vật](#nhân-vật)
+- [Kênh tự chạy](#kênh-tự-chạy)
+- [Tài khoản & kết nối](#tài-khoản--kết-nối)
+- [Phong cách video](#phong-cách-video)
+- [Podcast](#podcast)
+- [Audio Lab](#audio-lab)
+- [Voice Studio](#voice-studio)
+- [Thư viện](#thư-viện)
+- [Câu hỏi thường gặp](#câu-hỏi-thường-gặp)
+
+## Muse Studio
+
+**Dùng khi:** Bạn muốn video/ảnh giữ nguyên nhân vật làm thẳng trên tài khoản Muse, hoặc video dài 8–20 phút theo đúng skill bạn đã huấn luyện (ví dụ lịch sử người que).
+
+1. Tạo video & ảnh: chọn 1 trong 20 phong cách, mỗi dòng prompt ra một video; ảnh nhân vật/sản phẩm gắn thẻ @image1, @image2 (hoặc đặt tên ảnh rồi gõ @luna — gõ @ là hiện gợi ý) để giữ đúng mặt, đúng sản phẩm.
+2. Xưởng Skill: bấm “Nạp skill” (file .md/.txt/.docx/.zip hoặc dán chữ), nhập chủ đề, chọn độ dài, thêm ảnh nhân vật cần khoá cứng → “Viết kịch bản theo skill”.
+3. Bảng cảnh: “Vẽ ảnh” cho các cảnh → xem từng ảnh, Duyệt / Vẽ lại / Sửa prompt / Thay bằng ảnh của bạn. Chỉ ảnh đã duyệt mới được làm video.
+4. “Làm video” cho cảnh đã duyệt — video mở đầu đúng bằng ảnh đó. Xong bấm “Dựng phim có lời kể” để iCast đọc giọng, thêm phụ đề, nhạc nền.
+
+> 💡 Có nhiều tài khoản thì đặt “Chạy cùng lúc” 2–3 ở Tài khoản & kết nối: mỗi tài khoản một cửa sổ Chrome làm riêng, nhiều video cùng lúc (mỗi tài khoản vẫn làm từng yêu cầu một nên không chèn lệch cảnh; nên đặt proxy riêng cho từng tài khoản). Muse báo lỗi dịch vụ thì tự thử lại 2 lần. Hết lượt ở mọi tài khoản thì hàng đợi tự tạm dừng, giữ nguyên các mục.
+
+## Google Flow
+
+**Dùng khi:** Bạn có tài khoản Google (Gmail) và muốn làm ảnh, video hàng loạt bằng lượt / tín dụng của chính tài khoản đó — không tốn tiền API, nhiều tài khoản tự xoay vòng như Muse.
+
+1. Bấm nút tài khoản ở góc phải → “Thêm tài khoản (đăng nhập)”: iCast mở một cửa sổ Chrome riêng, bạn đăng nhập Google rồi bấm Kiểm tra. Thêm bao nhiêu tài khoản cũng được.
+2. Thêm ảnh tham chiếu (Chủ thể giữ người mẫu / sản phẩm, Bối cảnh, Phong cách), dán mỗi dòng một prompt hoặc bấm AI gợi ý prompt, chọn tỉ lệ và số ảnh rồi bấm Bắt đầu.
+3. Muốn có video: bật “Tạo video từ ảnh” → “Tài khoản Google Flow”, chọn số giây, độ nét — ảnh vừa tạo làm khung mở đầu, Google làm clip có tiếng. Lô cũ thì bấm “Tạo video cả lô”.
+4. Tải ZIP cả lô (ảnh + video + prompt Veo 3), hoặc chọn Thư mục lưu để iCast chép thẳng vào máy.
+
+> 💡 Clip 4 giây 720p tốn khoảng 12 tín dụng; video Google làm hỏng được hoàn tín dụng. Ô “Video làm cùng lúc” (2 là vừa) cho mỗi tài khoản làm vài video song song — lô nhanh gấp đôi. Dùng Gmail phụ: Google có thể tạm chặn khi làm quá dồn dập.
+
+## Tạo clip Veo
+
+**Dùng khi:** Bạn chỉ cần biến một danh sách mô tả (kèm ảnh nếu có) thành các clip ngắn — không cần dựng phim, lồng tiếng.
+
+1. Chọn “Làm video bằng”: Tài khoản Google Flow (tín dụng tài khoản Google, tự xoay vòng) hoặc Khoá Gemini API (trả tiền theo clip).
+2. Có ảnh thì thêm ảnh: “Khung mở đầu” để video chạy tiếp từ ảnh, hoặc “Giữ chủ thể” (tối đa 3 ảnh) để giữ người mẫu / sản phẩm.
+3. Chọn khung dọc / ngang, độ nét, số giây (3–15), dán mỗi dòng một cảnh (tiếng Anh cho kết quả tốt nhất) rồi bấm Tạo.
+4. Video hiện dần bên phải; dòng lỗi bấm làm lại riêng, xong tải ZIP hoặc mở thư mục lưu.
+
+> 💡 Hết tín dụng ở mọi tài khoản thì lô tự tạm dừng, giữ nguyên các dòng — thêm tài khoản ở trang Google Flow rồi bấm Chạy tiếp.
+
+## Tạo video hàng loạt
+
+**Dùng khi:** Bạn có sẵn nhiều ý tưởng và muốn ra nhiều video cùng lúc.
+
+1. Gõ mỗi ý tưởng một dòng vào ô Prompt, hoặc bấm “Mẫu prompt” để chọn ý tưởng có sẵn.
+2. Chọn phong cách hình, giọng đọc, số cảnh, khung hình (dọc 9:16 cho TikTok, Reels) và “AI tạo hình”: miễn phí, Muse AI hoặc API trả phí.
+3. Bấm “Tạo & chạy” — mỗi dòng thành một video trong hàng đợi ở giữa màn hình.
+4. Bấm vào một video để xem, tải về, tạo lại hoặc làm gói đăng bài.
+
+> 💡 Có video lỗi thì bấm “Tạo lại video lỗi” — chạy lại tất cả trong một lần bấm.
+
+## Video bán hàng
+
+**Dùng khi:** Bạn bán hàng hoặc làm tiếp thị liên kết (Shopee, TikTok Shop) và cần video giới thiệu sản phẩm.
+
+1. Dán link sản phẩm (mỗi dòng một link) rồi bấm lấy thông tin, hoặc thêm sản phẩm thủ công và tải ảnh lên.
+2. Chọn mẫu kịch bản: Review, Quay sản phẩm, Người giới thiệu, Đời thường hoặc Cận cảnh.
+3. Chọn thời lượng, giọng đọc và số video cho mỗi sản phẩm.
+4. Bấm tạo — AI xem ảnh, viết lời quảng cáo, dựng video có phụ đề và lời kêu gọi mua.
+
+> 💡 Shopee đôi khi chặn đọc link tự động. Khi đó cứ tải ảnh sản phẩm lên và gõ tên, giá — kết quả vẫn như vậy.
+
+## Workflow
+
+**Dùng khi:** Bạn muốn làm phim nhân vật thật — nhân vật cử động, diễn, tự nói thoại, giữ nguyên khuôn mặt qua mọi cảnh (kiểu Google Flow).
+
+1. Chọn “Mẫu” → Phim hài 2 nhân vật hoặc Vlog 1 nhân vật, để “Kiểu video” là Phim nhân vật.
+2. Nối khối Nhân vật (đã có ảnh trong mục Nhân vật) vào các cảnh có mặt họ — cảnh nào nhắc tên nhân vật thì bấm “Tự nối nhân vật”; mỗi cảnh ghi diễn xuất + một câu thoại + ai nói.
+3. Chọn cách quay mỗi cảnh: kéo clip tự quay vào cảnh (miễn phí), hoặc chọn “Model quay phim” ngay trong Cài đặt workflow — Google Flow (tín dụng tài khoản Google), Hugging Face (miễn phí), Muse AI hay model trả phí.
+4. Bấm “Chạy” — iCast kiểm tra trước (cảnh thiếu nhân vật, khối chưa nối) rồi ghép phụ đề, nhạc, tiêu đề. Cảnh chưa ưng thì sửa rồi bấm “Tạo lại cảnh này”.
+
+> 💡 Bật “Nối tiếp” cho cảnh sau để nó bắt đầu từ khung cuối cảnh trước — phim liền mạch, mặt nhân vật giữ chắc hơn.
+
+## Truyện thành video
+
+**Dùng khi:** Bạn có một truyện dài và muốn chuyển thành loạt video theo từng chương.
+
+1. Tạo dự án mới, tải file truyện lên (Word, PDF, EPUB, TXT…) hoặc dán chữ vào.
+2. iCast tự chia chương, tìm nhân vật và vẽ ảnh nhân vật.
+3. Mở từng chương, bấm chạy để phân cảnh, đọc giọng, vẽ hình và dựng video.
+4. Chưa ưng cảnh nào thì sửa lời hoặc ảnh rồi dựng lại riêng cảnh đó.
+
+> 💡 Mỗi nhân vật trong truyện có thể có giọng đọc riêng — chỉnh trong phần nhân vật của dự án.
+
+## Xưởng tự động
+
+**Dùng khi:** Bạn muốn máy tự nghĩ nội dung và tự làm video, không phải viết gì.
+
+1. Chọn nguồn: “Ý tưởng đang hot” (điều người Việt đang tìm trên YouTube) hoặc một chuyên mục báo.
+2. Chọn số video (1–10), số cảnh, phong cách hình và giọng đọc.
+3. Bấm “Bắt đầu sản xuất” rồi cứ để đó.
+4. Video xong có sẵn gói đăng bài: ảnh bìa có tít và chữ đăng cho TikTok, Reels, Shorts, YouTube.
+5. Gói đăng bài tự viết theo ngôn ngữ của video (video tiếng Anh ra chữ tiếng Anh). Muốn tiếng khác thì chọn ở ô “Ngôn ngữ chữ đăng”, dặn thêm AI giọng văn / hashtag, sửa tít trên bìa hoặc bấm khung hình khác làm bìa.
+
+> 💡 Tắt app giữa chừng cũng không sao — mở lại là xưởng làm tiếp.
+
+## Đạo diễn AI
+
+**Dùng khi:** Bạn có một ý tưởng và muốn xem, sửa kịch bản trước khi dựng.
+
+1. Gõ ý tưởng, chọn một ý tưởng hot, hoặc chọn bài báo ở chế độ Tin tức.
+2. Bấm viết kịch bản — AI chia thành các cảnh, mỗi cảnh có lời đọc và mô tả hình.
+3. Sửa, thêm, bớt cảnh tuỳ ý rồi chọn giọng đọc.
+4. Bấm tạo video.
+
+> 💡 Chế độ Tin tức giữ đúng nội dung bài báo và ghi nguồn, không bịa thêm.
+
+## Phật pháp & Đạo lý
+
+**Dùng khi:** Bạn làm video pháp thoại, kinh, lời dạy với âm thanh thiền và hình ảnh thanh tịnh.
+
+1. Chọn bài mẫu có sẵn hoặc dán nội dung của bạn.
+2. Chọn giọng đọc, âm thanh nền, hình nền, kiểu phụ đề và khung hình.
+3. Bấm tạo — video có phụ đề chạy theo lời đọc.
+
+> 💡 Giọng trầm, đọc chậm hơn một chút sẽ hợp với nội dung thiền.
+
+## Khớp khẩu hình
+
+**Dùng khi:** Bạn có ảnh một nhân vật và muốn nhân vật đó nói, giảng bài, hoặc hát bài của bạn (tự sáng tác, làm bằng Suno) thành MV.
+
+1. Tải ảnh thấy rõ mặt, nhìn gần thẳng — hoặc chọn nhân vật trong thư viện.
+2. Tải file âm thanh (hoặc gõ lời để iCast đọc), chọn kiểu: Nói chuyện, Giảng bài hoặc Hát.
+3. Chọn Hát: iCast nghe bài, tìm điệp khúc. Chọn “Cả bài” hoặc “Đoạn hook” 15–45 giây; dán lời gốc để chữ karaoke chuẩn.
+4. Chọn công cụ (bài hát: cái có nhãn “Hát tốt”), rồi bấm “Tạo video khớp khẩu hình”.
+
+> 💡 Nhạc dạo không tốn lượt. Đoạn nào chưa ưng: mở video, bấm “Quay lại” ở đúng đoạn đó.
+
+## Lồng tiếng video
+
+**Dùng khi:** Bạn có video sẵn và muốn thay giọng gốc bằng giọng đọc AI tiếng Việt.
+
+1. Tải video lên.
+2. Dán lời thoại tiếng Việt (hoặc bản dịch) và chọn giọng đọc.
+3. Bấm lồng tiếng — giọng mới được khớp với thời lượng video.
+
+> 💡 Lời càng gọn càng khớp hình; câu quá dài sẽ bị đọc nhanh.
+
+## Tạo ảnh AI
+
+**Dùng khi:** Bạn cần ảnh minh hoạ, ảnh bìa hoặc ảnh nhân vật.
+
+1. Gõ mô tả bằng tiếng Việt, mỗi dòng một ảnh.
+2. Chọn phong cách và khung hình (dọc, ngang, vuông).
+3. Bấm tạo — ảnh hiện dần bên dưới, tải về hoặc dùng làm ảnh nhân vật.
+
+> 💡 Nhờ AI viết lại mô tả cho chi tiết hơn — ảnh đẹp hơn rõ rệt.
+
+## Nhân vật
+
+**Dùng khi:** Bạn muốn một nhân vật (người dẫn, nhân vật truyện, linh vật) trông giống nhau ở mọi cảnh, mọi video.
+
+1. Tạo nhân vật: đặt tên, tải ảnh chân dung để AI tự mô tả ngoại hình, hoặc tự viết mô tả.
+2. Chọn giọng đọc riêng cho nhân vật nếu muốn.
+3. Khi tạo video (hàng loạt, Workflow), chọn nhân vật này — iCast giữ nguyên ngoại hình ở mọi cảnh.
+
+> 💡 Mô tả càng cụ thể (tuổi, tóc, trang phục, màu sắc) thì các cảnh càng giống nhau.
+
+## Kênh tự chạy
+
+**Dùng khi:** Bạn muốn có kênh tự chạy: mỗi ngày máy tự nghĩ ý tưởng, tự làm video và tự đăng đúng giờ.
+
+1. Bấm “Tạo kênh”, mô tả chủ đề và khán giả (bấm “AI gợi ý” để xem thử ý tưởng).
+2. Chọn nguồn ý tưởng (AI theo chủ đề, đang hot, tin tức, hoặc danh sách prompt của bạn).
+3. Đặt số video mỗi ngày, giờ đăng, ngày trong tuần.
+4. Chọn phong cách và nơi đăng (YouTube/Facebook cần kết nối ở Tài khoản & kết nối), rồi bật kênh.
+
+> 💡 Lịch chỉ chạy khi iCast đang mở — để máy bật, iCast tự làm trước giờ đăng khoảng 1 tiếng.
+
+## Tài khoản & kết nối
+
+**Dùng khi:** Bạn muốn video AI chuyển động thật, ảnh đẹp hơn, chạy nhiều video hơn mỗi ngày, hoặc tự đăng lên YouTube/Facebook.
+
+1. Video AI & ảnh xịn: tạo khoá fal.ai, nạp ít tiền, dán khoá → “Lưu & kiểm tra”, đặt hạn mức chi tiêu.
+2. Ảnh nhanh, giữ đúng nhân vật: dán khoá Pollinations (khoảng 130 đ mỗi ảnh) — khỏi chờ 45 giây mỗi ảnh.
+3. Hugging Face (miễn phí, không cần thẻ): thêm mã truy cập để quay Phim nhân vật và Khớp khẩu hình.
+4. Thêm khoá Gemini từ nhiều tài khoản Google để không bị hết hạn mức miễn phí.
+5. YouTube: làm theo 5 bước tạo khoá OAuth rồi bấm “Kết nối YouTube”. Facebook: dán Page ID và mã truy cập trang.
+
+> 💡 Đã đặt hạn mức chi tiêu thì không bao giờ tiêu lố: vượt hạn mức, cảnh đó tự dùng bản miễn phí.
+
+## Phong cách video
+
+**Dùng khi:** Bạn muốn video trông chuyên nghiệp như kênh lớn: phụ đề nhảy chữ, tít mở đầu, nhạc nền, chuyển cảnh mượt, logo kênh.
+
+1. Chọn kiểu phụ đề (karaoke, chữ to kiểu TikTok, ô màu…) và màu chữ đang đọc.
+2. Chọn cảm xúc nhạc nền hoặc để máy tự chọn theo kịch bản; tải nhạc riêng nếu có.
+3. Chọn kiểu chuyển cảnh, độ mạnh chuyển động ảnh; bật logo, thẻ mở đầu / thẻ kết của kênh.
+4. Bấm “Xem thử video có tiếng”, ưng thì “Lưu phong cách” — mọi video từ giờ dùng phong cách này.
+
+> 💡 Video đã làm xong vẫn đổi được: ở Tạo video hàng loạt bấm “Dựng lại theo phong cách mới” — giữ nguyên kịch bản, ảnh, giọng, chỉ mất vài chục giây.
+
+## Podcast
+
+**Dùng khi:** Bạn muốn biến file âm thanh (podcast, bài giảng, nhạc) thành video có sóng nhạc chuyển động.
+
+1. Tải file âm thanh lên.
+2. Chọn kiểu sóng nhạc, màu, vị trí và ảnh nền.
+3. Bấm tạo video. Có thêm công cụ cắt, ghép và đổi khung hình.
+
+> 💡 Khung dọc 9:16 hợp TikTok, Reels; khung ngang 16:9 hợp YouTube.
+
+## Audio Lab
+
+**Dùng khi:** Bạn cần làm sạch âm thanh: lọc tiếng ồn, tách giọng khỏi nhạc, tự hạ nhạc khi có lời, làm phụ đề tự động.
+
+1. Chọn công cụ cần dùng.
+2. Tải file âm thanh hoặc video lên.
+3. Bấm xử lý, nghe thử rồi tải về.
+
+> 💡 Lọc ồn trước rồi mới làm phụ đề — phụ đề sẽ chính xác hơn.
+
+## Voice Studio
+
+**Dùng khi:** Bạn muốn chuyển văn bản thành giọng nói — tiếng Việt, Anh, Hàn, Nhật, Trung và hơn 70 ngôn ngữ khác — để tải về hoặc gắn vào video.
+
+1. Dán văn bản (tới 50.000 ký tự). Để “Tự nhận” thì iCast nhận ra ngôn ngữ và chọn sẵn giọng bản xứ của tiếng đó.
+2. Bấm “Nghe thử” để chọn giọng và tốc độ, rồi bấm “Đọc thành giọng nói”. Văn bản dài được đọc ở nền, có thanh tiến độ.
+3. Tải file âm thanh và phụ đề .srt, hoặc gắn bản đọc vào một đoạn video.
+
+> 💡 Giọng bản xứ của Edge là miễn phí. Với tiếng Việt còn có giọng nhân bản của bạn và bảng sửa cách đọc tên riêng, từ viết tắt.
+
+## Thư viện
+
+**Dùng khi:** Bạn muốn tìm lại mọi video, âm thanh đã làm ở mọi xưởng, hoặc xem ổ đĩa còn bao nhiêu chỗ.
+
+1. Xem mọi thành phẩm theo từng xưởng.
+2. Bấm vào một mục để xem, tải về hoặc làm gói đăng bài.
+3. Vào “Dọn dẹp” để xoá file tạm, file thừa và lấy lại dung lượng.
+
+> 💡 Dọn dẹp chỉ xoá file tạm và file không còn dùng — video thành phẩm vẫn giữ nguyên.
+
+## Câu hỏi thường gặp
+
+### Sao lưu, khôi phục và chuyển iCast sang máy khác thế nào?
+
+Vào Cài đặt, Dữ liệu và sao lưu, bấm Sao lưu ngay. iCast gói video, dự án, khoá và cài đặt thành một file zip trong thư mục Tải về. Tắt Kèm video ảnh âm thanh để có bản gọn. Trong file có khoá của bạn nên đừng gửi cho người khác. Khôi phục hoặc chuyển máy: bấm Khôi phục từ file sao lưu, chọn file zip, rồi tắt và mở lại iCast. Dữ liệu đang có không bị xoá mà được giữ lại ở thư mục riêng. Máy mới cần key kích hoạt riêng. Cần người hỗ trợ: bấm Xuất gói hỗ trợ, gửi file zip gồm nhật ký và thông tin máy, khoá đã được che.
+
+### Làm MV ca sĩ AI từ ảnh và bài hát thế nào? Có miễn phí không?
+
+Vào Khớp khẩu hình, tải ảnh ca sĩ và file bài hát, chọn kiểu nội dung Hát. iCast nghe bài, tìm câu hát và điệp khúc, cắt cảnh đúng nhịp, đổi khung toàn trung cận, chạy chữ karaoke. Chọn Cả bài hoặc Đoạn hook 15 đến 45 giây cho TikTok, Reels. Dán lời gốc, từ Suno thì giữ nguyên Verse, Chorus, để chữ đúng từng chữ. Có file giọng hát tách riêng, Suno Get Stems Vocals, thì tải thêm để môi khớp chuẩn hơn. Miễn phí: thêm tài khoản Hugging Face ở Tài khoản và kết nối, mỗi tài khoản có lượt riêng mỗi ngày. Trả phí: khoá fal.ai cho chất lượng cao hơn. Chỉ đoạn có lời hát mới tính lượt hoặc tiền, nhạc dạo không tốn.
+
+### Làm phim nhân vật (nhân vật cử động, nói thoại) có cách nào miễn phí không?
+
+Có hai cách không tốn tiền API. Cách 1 Google Flow: thêm và đăng nhập tài khoản Google ở trang Google Flow, rồi trong Cài đặt workflow chọn Model quay phim là Google Flow, hoặc bật Dùng Google Flow để quay video AI ở Tài khoản và kết nối. iCast tự quay bằng tín dụng của tài khoản (gói Google AI Pro khoảng 1000 tín dụng mỗi tháng, clip 4 giây khoảng 12 tín dụng), nhân vật tự nói, hết tín dụng tự chuyển tài khoản. Vẫn có thể tự quay trên Flow rồi kéo clip vào cảnh. Cách 2 Hugging Face: vào Tài khoản và kết nối, thêm mã truy cập Hugging Face, bật Dùng Hugging Face để quay Phim nhân vật. Mỗi tài khoản khoảng 4 clip mỗi ngày, chất lượng thấp hơn model trả phí.
+
+### Muốn phim nhân vật đẹp nhất thì dùng gì, tốn bao nhiêu?
+
+Gắn khoá Gemini có bật thanh toán để dùng Gemini Omni Flash, khoảng 0,07 USD mỗi giây ở 720p, một phim 4 cảnh 6 giây khoảng 1,7 USD. Hoặc khoá fal.ai với Kling O3 khoảng 0,11 USD mỗi giây. Nhớ nâng hạn mức chi tiêu mỗi video ở Tài khoản và kết nối.
+
+### Vì sao mỗi ảnh mất khoảng 45 giây? Làm sao cho nhanh hơn?
+
+iCast đang dùng nguồn vẽ ảnh FLUX miễn phí, nguồn này chỉ cho mỗi máy vẽ 1 ảnh mỗi 45 giây, nên video 5 cảnh mất khoảng 4 phút cho phần hình. Muốn nhanh hơn và giữ đúng nhân vật: vào Tài khoản và kết nối, mục Pollinations, tạo khoá sk_ tại enter.pollinations.ai rồi dán vào, kiểm tra khoá không tốn tiền. Ảnh FLUX.2 khoảng 130 đồng mỗi ảnh, trả bằng pollen đã nạp hoặc pollen miễn phí nhận qua nhiệm vụ trên trang Pollinations. Tắt đi thì ảnh quay về nguồn miễn phí. Muốn ảnh đẹp hơn nữa: bật thanh toán cho khoá Google để dùng Gemini Image, hoặc dùng khoá fal.ai.
+
+### Chọn AI tạo hình riêng cho từng mục được không?
+
+Được. Ô AI tạo hình có ở Tạo video hàng loạt, Đạo diễn AI, Xưởng tự động, Kênh tự chạy, Workflow, Video bán hàng khi bật cảnh AI, Tạo ảnh AI, Nhân vật và Phật pháp. Để Theo cài đặt chung thì dùng nguồn mặc định ở Tài khoản và kết nối. Chọn Miễn phí thì chắc chắn không tốn tiền. Chọn Muse AI, Google Flow hoặc một API trả phí thì chỉ lần đó dùng nguồn ấy, không đổi cài đặt chung, và không vượt hạn mức chi tiêu đã đặt. Nguồn còn mờ là chưa kết nối. Riêng Phật pháp mặc định luôn vẽ ảnh miễn phí.
+
+### Vì sao video báo “đã đọc bằng giọng dự phòng”?
+
+Dịch vụ giọng đọc đôi lúc từ chối một đoạn, ví dụ Edge quá tải hoặc Gemini hết lượt miễn phí. Thay vì để video hỏng, iCast đọc lại một lần rồi mới đổi sang giọng cùng giới tính của dịch vụ còn lại, Edge đổi sang Gemini và ngược lại. Việc này áp dụng cho video theo cảnh, Phật pháp, Podcast, Lồng tiếng và Khớp khẩu hình. Muốn đúng giọng đã chọn thì tạo lại sau ít phút. Giọng dự phòng Gemini chỉ dùng được khi máy đã có khoá Gemini.
+
+### Khoá Gemini dùng để làm gì?
+
+Gemini là AI khuyên dùng của iCast: viết kịch bản, xem ảnh và video để chọn ảnh bìa và viết chữ đăng bài, gợi ý ý tưởng hot, chấm điểm video và mở 30 giọng đọc Gemini. Khoá miễn phí lấy tại aistudio.google.com/apikey rồi dán vào Tài khoản và kết nối, mục Khoá Gemini. Thêm khoá từ nhiều tài khoản Google để không bị hết lượt.
+
+### AI chạy trên máy là gì, có nên tải không?
+
+Đây là module tải thêm, không bắt buộc: mô hình Qwen3.5 chạy ngay trên Mac chip Apple, không cần mạng. Tải ở Cài đặt, mục Mô hình AI chạy trên máy, khoảng 6,2 GB cho máy 16 GB RAM, bản 4B khoảng 3,2 GB cho máy 8 GB. Văn của Gemini hay hơn nên Gemini vẫn là lựa chọn khuyên dùng; AI trên máy viết thay khi Gemini hết lượt, mất mạng hoặc chưa có khoá. Không nghe được âm thanh. Khi chạy chiếm vài GB RAM và tự tắt sau 10 phút không dùng.
+
+### Workflow có những khối nào, chỉnh tham số ở đâu?
+
+Kéo khối từ bảng bên trái vào bảng vẽ. AI biên kịch: gõ ý tưởng, chọn số cảnh và giọng văn, bấm Viết cảnh là các cảnh hiện ra để sửa. Khối tham số cắm vào Ghép video, mỗi loại một cổng màu: Giọng đọc (giọng, tốc độ), Nhạc nền (tâm trạng, bài cụ thể nghe thử được, âm lượng, tự nhỏ khi có lời), Phụ đề (kiểu chữ có ảnh xem trước, vị trí, cỡ, màu), Hình ảnh và chuyển động (phong cách ảnh, 3D), Chuyển cảnh và mở đầu, Thương hiệu kênh (logo, tên kênh, thẻ mở đầu, thẻ kết). Bấm vào khối để chỉnh ở bảng bên phải. Chỉ đổi nhạc, phụ đề, chuyển cảnh, thương hiệu rồi bấm Chạy thì iCast chỉ dựng lại video, không đọc giọng hay vẽ ảnh lại. Ctrl hoặc Cmd Z hoàn tác, C và V sao chép, D nhân bản, nút Sắp xếp tự xếp gọn. Cần bảng vẽ rộng hơn thì bấm Toàn màn hình ở góc trên bảng vẽ, bấm Esc để thoát, hoặc thu gọn danh sách khối bên trái, ẩn cột cài đặt bên phải. Khi thu nhỏ để xem toàn cảnh, mỗi khối hiện tên lớn dễ đọc. Bấm đúp vào một khối để phóng tới khối đó và mở phần cài đặt.
+
+### Muốn tự sửa video như CapCut thì làm sao?
+
+Dùng Trình dựng: ở trang video bấm Sửa trong Trình dựng, ở Thư viện bấm nút Trình dựng trên video, hoặc mở mục Trình dựng ở thanh bên. Video làm theo cảnh mở ra mỗi cảnh một clip, lời đọc đi kèm, phụ đề và tiêu đề sửa được, nhạc nền riêng. Có timeline nhiều lớp, cắt, tách, đổi tốc độ, keyframe, chuyển cảnh, hiệu ứng, chỉnh màu. Muốn xoá logo trên video của bạn: chọn clip, bấm Xoá logo, khoanh vùng logo bằng chuột, chọn Lấp nền hoặc Làm mờ. Lần đầu Trình dựng hỏi một thư mục để lưu dự án. Dựng xong bấm Xuất rồi Gửi về iCast, bản mới hiện trong Thư viện. Cần Chrome hoặc Edge; đang xem bằng Safari thì iCast tự mở bằng Chrome hoặc Edge có trên máy.
+
+### Video bị lỗi thì làm gì?
+
+Mở video đó và bấm Tạo lại. Ở Tạo video hàng loạt có nút Tạo lại video lỗi để chạy lại tất cả video lỗi. Vẫn lỗi thì mở thanh Nhật ký ở đáy màn hình xem lý do và vào Cài đặt Kiểm tra hệ thống.
+
+### Tắt app giữa chừng có mất việc không?
+
+Không mất thành phẩm. Video đã xong vẫn còn nguyên, video đang chờ sẽ tự chạy tiếp khi mở lại. Bước đang chạy dở lúc tắt được đánh dấu lỗi, bấm Tạo lại là xong. Xưởng tự động cũng tự làm tiếp.
+
+### Ổ đĩa sắp đầy, dọn thế nào?
+
+Vào Thư viện, Dọn dẹp. iCast liệt kê file tạm, file tải lên không dùng tới và file thừa kèm dung lượng, bạn chọn rồi xoá. Video thành phẩm không bị đụng tới. Muốn xoá hẳn một video thì xoá ở chính mục đó trong Thư viện.
+
+### Làm sao để nhân vật giống nhau giữa các cảnh?
+
+Tạo nhân vật trong mục Nhân vật với mô tả ngoại hình thật cụ thể: tuổi, khuôn mặt, tóc, trang phục, màu sắc. Khi tạo video, chọn nhân vật đó, iCast chèn đúng mô tả và một hạt giống cố định vào mọi cảnh có nhân vật nên ảnh giữ được nét giống nhau. Nguồn ảnh miễn phí chưa nhận ảnh mẫu nên mô tả bằng chữ là quan trọng nhất.
+
+### Nút “Dừng” trên thanh trên cùng để làm gì?
+
+Tạm dừng hàng đợi: không nhận việc mới, ví dụ khi cần máy rảnh để làm việc khác hoặc muốn sửa vài video trước khi dựng. Việc đang chạy vẫn làm cho xong. Bấm Chạy tiếp để các video đang chờ được dựng lần lượt. Trạng thái tạm dừng được giữ cả khi tắt mở lại app.
+
+### Thanh “Nhật ký” ở đáy màn hình là gì?
+
+Thanh Nhật ký cho biết máy đang làm gì: bắt đầu, xong từng bước, lỗi. Bấm vào để mở xem đầy đủ, Sao chép để gửi cho người hỗ trợ khi cần. Muốn gửi đầy đủ hơn: Cài đặt, Dữ liệu và sao lưu, Xuất gói hỗ trợ.
+
+---
+
+Góp ý, báo lỗi: nhắn **Mr. Điện** qua [Facebook](https://www.facebook.com/dienmoc86) · Kênh [YouTube](https://www.youtube.com/@aiconnhangheo)
