@@ -259,7 +259,7 @@ Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái).
 
 ### Cho Claude, Cursor, Codex, n8n… dùng iCast thế nào? (Kết nối AI Agent)
 
-Cài đặt, Kết nối AI Agent: bật công tắc, iCast tự tạo khoá riêng. Chọn ứng dụng Claude Code, Claude Desktop, Cursor, Codex, VS Code hoặc n8n, bấm Chép rồi dán đoạn cấu hình. Agent có 19 lệnh: tạo ảnh, video bằng Muse và Google Flow, ảnh thành video, nối tiếp, ghép phim, đọc giọng kể cả giọng nhân bản, lồng tiếng, video podcast. Mỗi khoá có giới hạn video và ảnh mỗi ngày, mặc định 30 video 100 ảnh, sửa ngay dưới khoá. Mặc định chỉ chính máy này gọi được; n8n trong Docker hay máy khác thì bật Cho máy khác trong mạng gọi.
+Cài đặt, Kết nối AI Agent: bật công tắc, iCast tự tạo khoá riêng. Chọn ứng dụng Claude Code, Claude Desktop, Cursor, Codex, VS Code hoặc n8n, bấm Chép rồi dán đoạn cấu hình. Agent có 22 lệnh: tạo ảnh, video bằng Muse và Google Flow, ảnh thành video, nối tiếp, ghép phim, đọc giọng kể cả giọng nhân bản và hội thoại nhiều giọng, lồng tiếng tự động (AI dịch hoặc AI thuyết minh), video podcast, dựng bảng phân cảnh từ một ý tưởng rồi vẽ ảnh và ra video. Mỗi khoá có giới hạn video và ảnh mỗi ngày, mặc định 30 video 100 ảnh, sửa ngay dưới khoá. Mặc định chỉ chính máy này gọi được; n8n trong Docker hay máy khác thì bật Cho máy khác trong mạng gọi.
 
 ### Sao lưu, khôi phục và chuyển iCast sang máy khác thế nào?
 

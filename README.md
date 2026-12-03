@@ -10,7 +10,7 @@ Google Flow** của chính bạn, nhiều tài khoản chạy cùng lúc. Phần
 
 | Máy của bạn | Tải bộ cài |
 |---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.0** |
+| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.1** |
 | 🍏 **Mac chip Intel** (macOS 12 trở lên) | [**⬇️ Tải iCast Pro cho Mac Intel**](https://github.com/dienmoc86/icast-download/releases/download/v1.3.0/iCast-Pro-Mac-Intel.dmg) · .dmg · 43 MB · bản 1.3.0 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 | Mac chip Apple (M1, M2, M3…) | Chưa có ở trang này — hỏi người gửi iCast Pro cho bạn. |
 
@@ -56,6 +56,16 @@ trên màn hình Kích hoạt của **chính máy này**. Hạn dùng xem ở *C
    làm video AI chuyển động thật mà không tốn tiền API.
 
 Trong app có trang **Hướng dẫn** (thanh bên trái) giải thích từng xưởng và câu hỏi thường gặp.
+
+## Có gì mới ở bản 1.7.1 (04/12/2026)
+
+- **AI Agent làm được các tính năng mới** — ứng dụng AI (Claude, Cursor, Codex, n8n…) nối với iCast qua *Cài đặt → Kết nối
+  AI Agent* giờ có 22 lệnh: đọc hội thoại nhiều giọng, lồng tiếng tự động một video sang ngôn ngữ khác (giữ nhạc nền), dựng
+  bảng phân cảnh từ một ý tưởng rồi vẽ ảnh và xuất video.
+- **Bảng phân cảnh viết đúng tiếng Việt có dấu** — khi máy chủ Gemini bận, AI dự phòng có lúc viết lời không dấu hoặc trả kết
+  quả hỏng; iCast giờ tự hỏi lại thay vì để giọng đọc đọc sai.
+- **Video từ ảnh: tự dọn ảnh đã tải lên** — xoá video làm từ ảnh của bạn là xoá luôn bản ảnh tải lên (ảnh trong video vẫn còn
+  nguyên); ảnh tải lên không dùng cho video nào được dọn khi mở iCast.
 
 ## Có gì mới ở bản 1.7.0 (04/12/2026)
 
