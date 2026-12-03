@@ -10,7 +10,7 @@ Google Flow** của chính bạn, nhiều tài khoản chạy cùng lúc. Phần
 
 | Máy của bạn | Tải bộ cài |
 |---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.6.1** |
+| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.0** |
 | 🍏 **Mac chip Intel** (macOS 12 trở lên) | [**⬇️ Tải iCast Pro cho Mac Intel**](https://github.com/dienmoc86/icast-download/releases/download/v1.3.0/iCast-Pro-Mac-Intel.dmg) · .dmg · 43 MB · bản 1.3.0 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 | Mac chip Apple (M1, M2, M3…) | Chưa có ở trang này — hỏi người gửi iCast Pro cho bạn. |
 
@@ -57,26 +57,43 @@ trên màn hình Kích hoạt của **chính máy này**. Hạn dùng xem ở *C
 
 Trong app có trang **Hướng dẫn** (thanh bên trái) giải thích từng xưởng và câu hỏi thường gặp.
 
-## Có gì mới ở bản 1.6.1 (04/12/2026)
+## Có gì mới ở bản 1.7.0 (04/12/2026)
 
-- **Giọng ✨ Biểu cảm tự hiện khi có khoá Gemini** — đã dán khoá Gemini miễn phí là 30 giọng Gemini biểu cảm (vui, buồn, thì
+- **Bảng phân cảnh kéo thả, nhân vật đồng nhất** — trong *Workflow* có thêm khối **Bối cảnh** và **Đạo cụ / con vật**: nối
+  vào cảnh nào thì cảnh đó được vẽ theo đúng ảnh mẫu, nên nhân vật, nơi chốn, đồ vật giống nhau ở mọi cảnh. Nút *AI dựng
+  bảng* biến một ý tưởng thành bảng có sẵn nhân vật, bối cảnh, các cảnh và dây nối; *Vẽ ảnh cả bảng* vẽ hết ảnh còn thiếu;
+  mỗi cảnh vẽ 1–4 phương án để chọn. Dùng Muse AI hoặc Google Flow bằng tài khoản miễn phí (mỗi ảnh khoảng 1–2 phút).
+- **Lồng tiếng tự động: AI nghe, dịch và đọc lại** — tải video lên, chọn ngôn ngữ: AI nghe lời gốc, dịch từng câu đúng mốc
+  thời gian (sửa lại từng câu được), đọc bằng giọng bản xứ và gắn phụ đề. Video không lời thì AI xem hình rồi viết lời
+  thuyết minh. Có bộ lọc AI tách giọng gốc ra, giữ lại nhạc nền và tiếng động (lần đầu tải bộ lọc 64 MB).
+- **Hội thoại nhiều giọng trong Voice Studio** — viết mỗi lượt lời một dòng dạng `Tên: lời nói` — mỗi vai đọc bằng một giọng
+  riêng (kể cả giọng biểu cảm và giọng nhân bản), mỗi vai nói một thứ tiếng cũng được. Ra một file có quãng nghỉ giữa các
+  lượt và phụ đề ghi tên vai.
+- **Làm video từ ảnh của chính bạn** — ô *Tạo nhanh* ở Tổng quan nhận 1–20 ảnh: mỗi ảnh là một cảnh, AI nhìn ảnh để viết lời
+  kể, rồi làm thành ảnh chuyển động 3D (miễn phí) hoặc video AI. Dùng đúng ảnh của bạn, không vẽ lại.
+- **Kho AI miễn phí** — một trang liệt kê mọi nguồn AI không mất tiền mà iCast dùng được — viết kịch bản, giọng đọc, vẽ ảnh,
+  làm video, bài hát: nguồn nào đang dùng, giới hạn ra sao, bấm một nút để đặt làm mặc định hoặc đi tới đúng chỗ thêm tài
+  khoản miễn phí.
+- **Giọng nhân bản đọc được tiếng Anh** — giọng nhân bản của bạn giờ đọc được cả tiếng Việt lẫn tiếng Anh, và được giữ
+  nguyên khi đặt *Ngôn ngữ video* là tiếng Anh.
+- **Sáng tác bài hát bằng AI (thử nghiệm)** — ở *Khớp khẩu hình*: gõ ý tưởng, AI viết lời rồi hát thành bài có nhạc đệm, đưa
+  thẳng sang làm MV. Chạy trên máy chủ miễn phí của Hugging Face nên không có tài khoản thì chỉ được khoảng 1 bài mỗi ngày;
+  thêm tài khoản Hugging Face miễn phí để có nhiều lượt hơn.
+- **Sửa lỗi trên Windows** — clip tự quay và ảnh khung đầu kéo vào cảnh của Workflow giờ gắn được đúng.
+- **Giọng ✨ Biểu cảm tự hiện khi có khoá Gemini** (từ bản 1.6.1) — đã dán khoá Gemini miễn phí là 30 giọng Gemini biểu cảm (vui, buồn, thì
   thầm, hào hứng…) có ngay trong mọi ô chọn giọng, ở nhóm *Gemini (Google) ✨ Biểu cảm*. Không phải thêm model ở Cài đặt nữa.
-- **Chọn ngôn ngữ video: Anh, Nhật, Hàn, Trung…** — ô *Ngôn ngữ video* ở Tạo nhanh, Tạo video hàng loạt và Kênh tự chạy: AI
+- **Chọn ngôn ngữ video: Anh, Nhật, Hàn, Trung…** (từ bản 1.6.1) — ô *Ngôn ngữ video* ở Tạo nhanh, Tạo video hàng loạt và Kênh tự chạy: AI
   viết lời, tiêu đề, phụ đề bằng ngôn ngữ đó, giọng đọc tự đổi sang giọng bản xứ. Ý tưởng vẫn gõ tiếng Việt được. Phụ đề tiếng
   Nhật, Trung, Thái tự xuống dòng gọn trong khung.
-- **Kết nối nhiều Trang Facebook** — dán một mã truy cập là iCast thêm mọi Trang bạn quản lý; lúc đăng bài và trong Kênh tự chạy
+- **Kết nối nhiều Trang Facebook** (từ bản 1.6.1) — dán một mã truy cập là iCast thêm mọi Trang bạn quản lý; lúc đăng bài và trong Kênh tự chạy
   chọn Trang nào nhận bài.
-- **Nhắc khi nguồn ảnh không giữ được mặt nhân vật** — chọn nhân vật mà AI tạo hình là ảnh miễn phí thì iCast báo ngay, kèm nút
+- **Nhắc khi nguồn ảnh không giữ được mặt nhân vật** (từ bản 1.6.1) — chọn nhân vật mà AI tạo hình là ảnh miễn phí thì iCast báo ngay, kèm nút
   đổi sang Google Flow hoặc Muse AI để nhân vật giống nhau ở mọi cảnh.
 - **Kết nối AI Agent (MCP & API)** (từ bản 1.6.0) — Claude Code, Claude Desktop, Cursor, Codex, VS Code, n8n… gọi thẳng iCast:
   tạo ảnh / video bằng Muse và Google Flow, đọc giọng, lồng tiếng, làm video podcast. Bật ở Cài đặt, bấm Chép rồi dán vào là
   dùng; mỗi khoá có giới hạn video / ảnh mỗi ngày.
 - **Muse trả lời bằng chữ thì tự nhắc làm luôn** (từ bản 1.6.0) — khi Muse viết «brief» hay hỏi lại thay vì làm video, iCast
   nhận ra và nhắn «làm luôn» trong cùng cuộc trò chuyện, không còn chờ vài phút rồi báo lỗi.
-- **Muse chạy nhiều tài khoản cùng lúc, proxy riêng từng tài khoản** (từ bản 1.5.1) — mỗi tài khoản Muse một cửa sổ Chrome
-  riêng, chọn 1–6 luồng; mỗi tài khoản một IP nếu muốn.
-- **Làm ảnh + video bằng tài khoản Google Flow** (từ bản 1.5.0) — clip có tiếng bằng tín dụng của chính tài khoản Google, nhiều
-  tài khoản tự xoay vòng; dùng được ở ô *AI tạo hình* và *Model quay phim* của mọi xưởng.
 
 ## iCast làm được gì
 
@@ -108,6 +125,12 @@ Nối các khối Nhân vật · Cảnh · Giọng đọc · Nhạc nền · Ph�
 mọi cảnh. Chọn cách quay mỗi cảnh: Google Flow, Muse, Hugging Face (miễn phí) hoặc model trả phí.
 
 ![Workflow](anh/workflow.jpg)
+
+**Bảng phân cảnh đồng nhất** (từ bản 1.7.0): thêm khối Bối cảnh, Đạo cụ / con vật rồi nối vào các cảnh — AI vẽ cảnh nào cũng đúng
+nhân vật, đúng nơi chốn. Gõ một ý tưởng, bấm *AI dựng bảng* là có cả bảng; bấm *Vẽ ảnh cả bảng* là có đủ ảnh, mỗi cảnh chọn
+trong 1–4 phương án.
+
+![Bảng phân cảnh đồng nhất](anh/bang-phan-canh.jpg)
 
 ### Và còn nữa
 

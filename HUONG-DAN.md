@@ -93,7 +93,7 @@ Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái).
 3. Chọn cách quay mỗi cảnh: kéo clip tự quay vào cảnh (miễn phí), hoặc chọn “Model quay phim” ngay trong Cài đặt workflow — Google Flow (tín dụng tài khoản Google), Hugging Face (miễn phí), Muse AI hay model trả phí.
 4. Bấm “Chạy” — iCast kiểm tra trước (cảnh thiếu nhân vật, khối chưa nối) rồi ghép phụ đề, nhạc, tiêu đề. Cảnh chưa ưng thì sửa rồi bấm “Tạo lại cảnh này”.
 
-> 💡 Bật “Nối tiếp” cho cảnh sau để nó bắt đầu từ khung cuối cảnh trước — phim liền mạch, mặt nhân vật giữ chắc hơn.
+> 💡 Chưa có gì trong tay? Bấm “AI dựng bảng”, gõ một ý tưởng là có cả bảng (nhân vật, bối cảnh, đạo cụ, các cảnh), rồi “Vẽ ảnh cả bảng” để mọi cảnh đúng nhân vật, đúng nơi chốn. Bật “Nối tiếp” cho cảnh sau để phim liền mạch hơn.
 
 ## Truyện thành video
 
@@ -152,13 +152,14 @@ Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái).
 
 ## Lồng tiếng video
 
-**Dùng khi:** Bạn có video sẵn và muốn thay giọng gốc bằng giọng đọc AI tiếng Việt.
+**Dùng khi:** Bạn có video sẵn và muốn lồng tiếng sang ngôn ngữ khác, thay giọng gốc bằng giọng AI, hoặc thêm lời thuyết minh cho video không lời.
 
 1. Tải video lên.
-2. Dán lời thoại tiếng Việt (hoặc bản dịch) và chọn giọng đọc.
-3. Bấm lồng tiếng — giọng mới được khớp với thời lượng video.
+2. Chọn cách viết lời: “AI dịch & lồng tiếng” (AI nghe lời gốc rồi dịch từng câu đúng mốc thời gian), “AI xem video, viết lời” (cho video không lời), hoặc “Tự gõ lời”.
+3. Xem lại và sửa từng câu, chọn giọng đọc; muốn giữ nhạc nền mà bỏ giọng cũ thì bật “Lọc bớt giọng gốc, giữ nhạc nền”.
+4. Bấm “Lồng tiếng và xuất video” — từng câu được đặt đúng chỗ, kèm phụ đề.
 
-> 💡 Lời càng gọn càng khớp hình; câu quá dài sẽ bị đọc nhanh.
+> 💡 Lời càng gọn càng khớp hình; câu quá dài sẽ bị đọc nhanh. Lọc giọng gốc mất thêm khoảng 1–2 lần thời lượng video.
 
 ## Tạo ảnh AI
 
@@ -331,6 +332,34 @@ Giọng biểu cảm là 30 giọng Gemini của Google: đọc vui, buồn, th�
 ### Làm sao để nhân vật giống nhau giữa các cảnh?
 
 Tạo nhân vật trong mục Nhân vật: tải ảnh mẫu lên hoặc bấm Vẽ chân dung, kèm mô tả ngoại hình cụ thể. Khi tạo video, chọn nhân vật đó và chọn AI tạo hình là Google Flow hoặc Muse AI, hai nguồn này nhìn ảnh mẫu nên giữ đúng khuôn mặt, quần áo ở mọi cảnh mà không tốn tiền API. Ảnh miễn phí FLUX không nhìn được ảnh mẫu, chỉ giữ theo lời tả nên mặt có thể đổi; khi đó iCast hiện lời nhắc kèm nút đổi sang nguồn giữ được mặt.
+
+### Bảng phân cảnh kéo thả: làm sao để nhân vật, bối cảnh, đạo cụ giống nhau ở mọi cảnh?
+
+Vào Workflow, bấm AI dựng bảng, gõ một ý tưởng hoặc dán cả câu chuyện, chọn số cảnh. AI tách ra nhân vật, bối cảnh, đạo cụ và từng cảnh rồi nối dây sẵn thành một bảng mới. Bấm Vẽ ảnh cả bảng: AI vẽ chân dung nhân vật, ảnh bối cảnh, đạo cụ, rồi ảnh từng cảnh. Mỗi cảnh nhìn ảnh của các khối đang nối vào nó nên nhân vật và nơi chốn giống nhau ở mọi cảnh. Muốn chọn kỹ hơn: bấm vào một cảnh, chọn 1 đến 4 phương án, bấm AI vẽ ảnh cảnh rồi bấm Dùng ảnh này ở phương án ưng ý. Tự dựng bảng cũng được: kéo khối Bối cảnh, Đạo cụ con vật ở nhóm Giữ đồng nhất vào bảng, tải ảnh của bạn lên hoặc để AI vẽ từ mô tả, rồi kéo dây từ khối đó vào các cảnh cần nó. Cần nguồn ảnh nhìn được ảnh mẫu: Muse AI hoặc Google Flow, đều dùng tài khoản miễn phí. Ảnh miễn phí FLUX không nhìn ảnh mẫu nên chỉ giống theo lời tả. Mỗi ảnh mất khoảng một đến hai phút. Xong bấm Chạy để ra video.
+
+### Lồng tiếng video sang ngôn ngữ khác, hoặc thuyết minh cho video không lời thế nào?
+
+Vào Lồng tiếng video, tải video lên rồi chọn cách viết lời. AI dịch và lồng tiếng: chọn ngôn ngữ đích, AI nghe lời gốc, dịch từng câu đúng mốc thời gian, bạn sửa lại từng câu được rồi bấm Lồng tiếng và xuất video; iCast đọc bằng giọng bản xứ, khớp từng câu vào đúng chỗ và gắn phụ đề. Bật Lọc bớt giọng gốc, giữ nhạc nền để AI tách lời nói cũ ra, chỉ còn nhạc và tiếng động; lần đầu tải bộ lọc 64 MB, bước lọc mất thêm khoảng một đến hai lần thời lượng video, máy yếu thì lâu hơn; nhạc nền có người hát thì phần hát cũng bị lọc. AI xem video, viết lời: dành cho video không có lời, AI nhìn hình rồi viết lời thuyết minh theo ý bạn dặn. Video dịch dài tối đa 40 phút, video thuyết minh tối đa 20 phút. Cần khoá Gemini.
+
+### Đọc hội thoại nhiều người, mỗi người một giọng thế nào?
+
+Voice Studio, chọn Hội thoại nhiều giọng. Viết mỗi lượt lời một dòng dạng Tên: lời nói. iCast tự nhận ra từng vai, ngôn ngữ vai đó nói và gợi ý sẵn giọng bản xứ xen kẽ nữ nam; bạn đổi giọng từng vai được, kể cả giọng biểu cảm Gemini và giọng nhân bản của bạn, bấm nút nghe thử cạnh từng vai. Bấm Đọc hội thoại là ra một file có quãng nghỉ giữa các lượt và phụ đề ghi tên vai. Mỗi vai nói một thứ tiếng khác nhau cũng được, ví dụ hội thoại Việt Anh để học ngoại ngữ.
+
+### Tôi có sẵn ảnh, muốn iCast làm thành video thì làm sao?
+
+Trang Tổng quan, ô Tạo nhanh: bấm Ảnh của bạn hoặc kéo thả 1 đến 20 ảnh vào. Mỗi ảnh là một cảnh theo đúng thứ tự bạn xếp. AI nhìn từng ảnh để viết lời kể bằng ngôn ngữ video đã chọn, bạn gõ thêm ý muốn kể cũng được. Chọn Ảnh chuyển động 3D miễn phí, ảnh có chiều sâu và máy quay lia nhẹ, hoặc Video AI để ảnh cử động thật. iCast dùng đúng ảnh của bạn, không vẽ lại. Cần khoá Gemini để AI nhìn ảnh.
+
+### Giọng nhân bản của tôi đọc tiếng Anh được không?
+
+Được. Giọng nhân bản VieNeu đọc được tiếng Việt và tiếng Anh: nó hiện trong Voice Studio khi chọn tiếng Anh, và được giữ nguyên khi bạn chọn Ngôn ngữ video là tiếng Anh. Tiếng Anh nghe rõ nhưng còn chút chất giọng Việt của người thu mẫu. Các ngôn ngữ khác như Nhật, Hàn, Trung thì giọng nhân bản chưa đọc được, iCast tự đổi sang giọng bản xứ.
+
+### Nhờ AI sáng tác cả bài hát (có người hát) rồi làm MV được không?
+
+Được. Vào Khớp khẩu hình, bấm Sáng tác bài hát bằng AI. Gõ ý tưởng, bấm AI viết lời, sửa tên bài, lời và phong cách nhạc, chọn giọng nữ, nam hoặc song ca và độ dài, rồi bấm Sáng tác bài hát. Bài xong nghe thử ngay, tải MP3, hoặc bấm Làm MV với bài này để đưa thẳng sang làm MV ca sĩ AI. Đây là bản thử nghiệm. Bài hát do mô hình ACE-Step chạy trên máy chủ miễn phí của Hugging Face: không có tài khoản thì chỉ được khoảng một bài mỗi ngày và có lúc phải chờ; thêm tài khoản Hugging Face miễn phí ở Tài khoản và kết nối thì được nhiều lượt hơn. Báo hết lượt thì chờ hôm sau hoặc thêm tài khoản rồi bấm Thử lại.
+
+### iCast dùng được những AI miễn phí nào? Xem và bật ở đâu?
+
+Mở trang Kho AI miễn phí ở menu bên trái. Trang này liệt kê mọi nguồn AI không mất tiền mà iCast hỗ trợ sẵn, chia theo việc: viết kịch bản, giọng đọc, vẽ ảnh, làm video, nhạc và bài hát. Mỗi nguồn ghi rõ dùng làm gì, giới hạn ra sao, đang dùng hay chưa thiết lập. Nguồn ảnh, video đã sẵn sàng thì bấm một nút để đặt làm mặc định; nguồn cần tài khoản thì có nút dẫn tới đúng chỗ thêm. iCast không tự đi tìm và thêm nguồn lạ trên mạng vì nguồn chưa kiểm chứng có thể lấy dữ liệu của bạn hoặc biến mất giữa chừng; nguồn mới đáng tin sẽ có trong bản cập nhật.
 
 ### Nút “Dừng” trên thanh trên cùng để làm gì?
 
