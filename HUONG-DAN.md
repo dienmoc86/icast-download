@@ -199,7 +199,7 @@ Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái).
 2. Ảnh nhanh, giữ đúng nhân vật: dán khoá Pollinations (khoảng 130 đ mỗi ảnh) — khỏi chờ 45 giây mỗi ảnh.
 3. Hugging Face (miễn phí, không cần thẻ): thêm mã truy cập để quay Phim nhân vật và Khớp khẩu hình.
 4. Thêm khoá Gemini từ nhiều tài khoản Google để không bị hết hạn mức miễn phí.
-5. YouTube: làm theo 5 bước tạo khoá OAuth rồi bấm “Kết nối YouTube”. Facebook: dán Page ID và mã truy cập trang.
+5. YouTube: làm theo 5 bước tạo khoá OAuth rồi bấm “Kết nối YouTube”. Facebook: dán một mã truy cập là iCast thêm mọi Trang bạn quản lý, lúc đăng chọn Trang nào cũng được.
 
 > 💡 Đã đặt hạn mức chi tiêu thì không bao giờ tiêu lố: vượt hạn mức, cảnh đó tự dùng bản miễn phí.
 
@@ -255,6 +255,10 @@ Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái).
 > 💡 Dọn dẹp chỉ xoá file tạm và file không còn dùng — video thành phẩm vẫn giữ nguyên.
 
 ## Câu hỏi thường gặp
+
+### Cho Claude, Cursor, Codex, n8n… dùng iCast thế nào? (Kết nối AI Agent)
+
+Cài đặt, Kết nối AI Agent: bật công tắc, iCast tự tạo khoá riêng. Chọn ứng dụng Claude Code, Claude Desktop, Cursor, Codex, VS Code hoặc n8n, bấm Chép rồi dán đoạn cấu hình. Agent có 19 lệnh: tạo ảnh, video bằng Muse và Google Flow, ảnh thành video, nối tiếp, ghép phim, đọc giọng kể cả giọng nhân bản, lồng tiếng, video podcast. Mỗi khoá có giới hạn video và ảnh mỗi ngày, mặc định 30 video 100 ảnh, sửa ngay dưới khoá. Mặc định chỉ chính máy này gọi được; n8n trong Docker hay máy khác thì bật Cho máy khác trong mạng gọi.
 
 ### Sao lưu, khôi phục và chuyển iCast sang máy khác thế nào?
 
@@ -312,9 +316,21 @@ Không mất thành phẩm. Video đã xong vẫn còn nguyên, video đang ch�
 
 Vào Thư viện, Dọn dẹp. iCast liệt kê file tạm, file tải lên không dùng tới và file thừa kèm dung lượng, bạn chọn rồi xoá. Video thành phẩm không bị đụng tới. Muốn xoá hẳn một video thì xoá ở chính mục đó trong Thư viện.
 
+### Giọng “✨ Biểu cảm” nằm ở đâu?
+
+Giọng biểu cảm là 30 giọng Gemini của Google: đọc vui, buồn, thì thầm, hào hứng theo ô Cảm xúc. Chỉ cần máy đã có khoá Gemini miễn phí ở Tài khoản và kết nối là các giọng này tự hiện trong mọi ô chọn giọng, ở nhóm Gemini (Google) có dấu Biểu cảm, kéo xuống dưới nhóm Edge. Ở ô Cảm xúc có sẵn nút Đổi sang giọng Gemini biểu cảm. Giọng Edge và giọng nhân bản chỉ đổi được nhịp đọc nhanh chậm, không diễn cảm xúc.
+
+### Làm video tiếng Anh, Nhật, Hàn… thế nào?
+
+Ở ô Tạo nhanh trang Tổng quan, Tạo video hàng loạt và Kênh tự chạy có ô Ngôn ngữ video. Chọn ngôn ngữ ở đó thì AI viết lời, tiêu đề, phụ đề bằng ngôn ngữ ấy và giọng đọc tự đổi sang giọng bản xứ; ý tưởng bạn vẫn gõ tiếng Việt được. Chỉ đổi giọng đọc sang giọng tiếng Anh mà không chọn ngôn ngữ thì lời vẫn là tiếng Việt. Gói đăng bài cũng viết theo ngôn ngữ của video.
+
+### Kết nối nhiều Trang Facebook được không?
+
+Được. Vào Tài khoản và kết nối, mục Facebook: dán một mã truy cập người dùng và để trống ô ID Trang, iCast thêm mọi Trang bạn đang quản lý. Muốn thêm Trang của tài khoản Facebook khác thì bấm Thêm Trang khác và dán mã của tài khoản đó. Một Trang được đặt làm mặc định; lúc đăng bài và trong Kênh tự chạy bạn chọn Trang nào nhận bài.
+
 ### Làm sao để nhân vật giống nhau giữa các cảnh?
 
-Tạo nhân vật trong mục Nhân vật với mô tả ngoại hình thật cụ thể: tuổi, khuôn mặt, tóc, trang phục, màu sắc. Khi tạo video, chọn nhân vật đó, iCast chèn đúng mô tả và một hạt giống cố định vào mọi cảnh có nhân vật nên ảnh giữ được nét giống nhau. Nguồn ảnh miễn phí chưa nhận ảnh mẫu nên mô tả bằng chữ là quan trọng nhất.
+Tạo nhân vật trong mục Nhân vật: tải ảnh mẫu lên hoặc bấm Vẽ chân dung, kèm mô tả ngoại hình cụ thể. Khi tạo video, chọn nhân vật đó và chọn AI tạo hình là Google Flow hoặc Muse AI, hai nguồn này nhìn ảnh mẫu nên giữ đúng khuôn mặt, quần áo ở mọi cảnh mà không tốn tiền API. Ảnh miễn phí FLUX không nhìn được ảnh mẫu, chỉ giữ theo lời tả nên mặt có thể đổi; khi đó iCast hiện lời nhắc kèm nút đổi sang nguồn giữ được mặt.
 
 ### Nút “Dừng” trên thanh trên cùng để làm gì?
 
