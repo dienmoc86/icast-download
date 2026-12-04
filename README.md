@@ -10,7 +10,7 @@ Google Flow** của chính bạn, nhiều tài khoản chạy cùng lúc. Phần
 
 | Máy của bạn | Tải bộ cài |
 |---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.2** |
+| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.3** |
 | 🍏 **Mac chip Intel** (macOS 12 trở lên) | [**⬇️ Tải iCast Pro cho Mac Intel**](https://github.com/dienmoc86/icast-download/releases/download/v1.3.0/iCast-Pro-Mac-Intel.dmg) · .dmg · 43 MB · bản 1.3.0 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 | Mac chip Apple (M1, M2, M3…) | Chưa có ở trang này — hỏi người gửi iCast Pro cho bạn. |
 
@@ -56,6 +56,11 @@ trên màn hình Kích hoạt của **chính máy này**. Hạn dùng xem ở *C
    làm video AI chuyển động thật mà không tốn tiền API.
 
 Trong app có trang **Hướng dẫn** (thanh bên trái) giải thích từng xưởng và câu hỏi thường gặp.
+
+## Có gì mới ở bản 1.7.3 (04/12/2026)
+
+- **Sửa lỗi Windows: «Xuất gói hỗ trợ» chạy lại được** — nút ở *Cài đặt → Dữ liệu và sao lưu* và ở trang báo lỗi bị hỏng trên
+  Windows, nay đã xuất được file gửi người hỗ trợ. Thư viện nhạc nền cũng trả đúng đường dẫn trên Windows.
 
 ## Có gì mới ở bản 1.7.2 (04/12/2026)
 
