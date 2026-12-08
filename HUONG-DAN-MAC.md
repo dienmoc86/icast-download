@@ -10,10 +10,10 @@ lồng tiếng Việt, hình ảnh và phụ đề. Dữ liệu của bạn nằ
 | Máy của bạn | Tải |
 |---|---|
 | **Mac chip Apple** (M1, M2, M3, M4… · macOS 14 trở lên) | **[iCast-Pro-Mac-Apple.dmg](https://github.com/dienmoc86/icast-download/releases/download/v1.7.4-mac/iCast-Pro-Mac-Apple.dmg)** (45 MB) — hoặc bản [.zip](https://github.com/dienmoc86/icast-download/releases/download/v1.7.4-mac/iCast-Pro-Mac-Apple.zip) |
-| **Mac chip Intel** (macOS 12 trở lên) | **[iCast-Pro-Mac-Intel.dmg](https://github.com/dienmoc86/icast-download/releases/download/v1.7.3-mac/iCast-Pro-Mac-Intel.dmg)** (55 MB) — hoặc bản [.zip](https://github.com/dienmoc86/icast-download/releases/download/v1.7.3-mac/iCast-Pro-Mac-Intel.zip) |
+| **Mac chip Intel** (macOS 14 trở lên) | **[iCast-Pro-Mac-Intel.dmg](https://github.com/dienmoc86/icast-download/releases/download/v1.7.4-mac/iCast-Pro-Mac-Intel.dmg)** (46 MB) — hoặc bản [.zip](https://github.com/dienmoc86/icast-download/releases/download/v1.7.4-mac/iCast-Pro-Mac-Intel.zip) |
 
-Bản Mac hiện có: **chip Apple 1.7.4** (08/12/2026, [bản phát hành và mã SHA-256](https://github.com/dienmoc86/icast-download/releases/tag/v1.7.4-mac)) ·
-**chip Intel 1.7.3** (08/12/2026, [bản phát hành và mã SHA-256](https://github.com/dienmoc86/icast-download/releases/tag/v1.7.3-mac)).
+Bản Mac hiện có: **1.7.4** cho cả chip Apple và chip Intel (08/12/2026) —
+[bản phát hành và mã kiểm tra SHA-256](https://github.com/dienmoc86/icast-download/releases/tag/v1.7.4-mac).
 
 > **Máy mình chip gì?** Bấm biểu tượng quả táo ở góc trái trên màn hình → **Giới thiệu về máy Mac này**
 > (About This Mac). Có dòng **Chip: Apple M…** là chip Apple; dòng **Bộ xử lý: … Intel …** là chip Intel.
@@ -21,7 +21,8 @@ Bản Mac hiện có: **chip Apple 1.7.4** (08/12/2026, [bản phát hành và m
 ## Yêu cầu
 
 - **Mac chip Apple:** macOS 14 (Sonoma) trở lên. Máy còn chạy macOS 12/13 hãy cập nhật macOS trước khi cài.
-- **Mac chip Intel:** macOS 12 (Monterey) trở lên. Riêng AI viết chạy ngay trên máy (Qwen) cần macOS 13.3 trở lên.
+- **Mac chip Intel:** macOS 14 (Sonoma) trở lên. Máy chạy macOS 13 có thể phải tự dựng thêm thư viện (rất lâu,
+  chưa chắc thành công); macOS 12 trở xuống không cài được — hãy cập nhật macOS trước.
 - Tải **đúng bản theo chip** (xem cách kiểm tra chip ở trên): bản chip Apple không chạy trên Mac Intel.
 - Ổ đĩa còn trống khoảng 3 GB (cần thêm chỗ nếu tải các mô hình AI chạy trên máy).
 - Có Internet (để cài lần đầu và dùng các dịch vụ AI).
