@@ -120,14 +120,14 @@ Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái).
 
 ## Đạo diễn AI
 
-**Dùng khi:** Bạn có một ý tưởng và muốn xem, sửa kịch bản trước khi dựng.
+**Dùng khi:** Bạn có một ý tưởng (hoặc một video mẫu đang hot) và muốn xem, sửa kịch bản trước khi dựng.
 
-1. Gõ ý tưởng, chọn một ý tưởng hot, hoặc chọn bài báo ở chế độ Tin tức.
+1. Gõ ý tưởng, chọn một ý tưởng hot, chọn bài báo ở chế độ Tin tức, hoặc dán link video YouTube ở chế độ Video mẫu để AI học cách làm.
 2. Bấm viết kịch bản — AI chia thành các cảnh, mỗi cảnh có lời đọc và mô tả hình.
-3. Sửa, thêm, bớt cảnh tuỳ ý rồi chọn giọng đọc.
+3. Sửa, thêm, bớt cảnh tuỳ ý rồi chọn giọng đọc, tốc độ đọc và cảm xúc giọng.
 4. Bấm tạo video.
 
-> 💡 Chế độ Tin tức giữ đúng nội dung bài báo và ghi nguồn, không bịa thêm.
+> 💡 Chế độ Tin tức giữ đúng nội dung bài báo và ghi nguồn, không bịa thêm. Chế độ Video mẫu chỉ học cách làm, lời và hình là sáng tác mới.
 
 ## Phật pháp & Đạo lý
 
@@ -329,13 +329,21 @@ Giọng biểu cảm là 30 giọng Gemini của Google: đọc vui, buồn, th�
 
 Được. Vào Tài khoản và kết nối, mục Facebook: dán một mã truy cập người dùng và để trống ô ID Trang, iCast thêm mọi Trang bạn đang quản lý. Muốn thêm Trang của tài khoản Facebook khác thì bấm Thêm Trang khác và dán mã của tài khoản đó. Một Trang được đặt làm mặc định; lúc đăng bài và trong Kênh tự chạy bạn chọn Trang nào nhận bài.
 
+### Học video kênh đối thủ rồi làm video mới (xào lại) thế nào?
+
+Vào Đạo diễn AI, chọn chế độ Video mẫu. Dán link video YouTube (video thường hoặc Shorts, để công khai) hoặc bấm Tải video lên với video TikTok, Facebook đã tải về máy, ghi thêm bạn muốn học gì rồi bấm Phân tích video. Khoảng 20 đến 60 giây, AI chỉ ra kiểu mở đầu giữ chân, bố cục từng đoạn kèm mốc thời gian, nhịp và phong cách, vì sao video hút người xem, chỗ còn yếu, và gợi ý 3 hướng làm video mới. Chọn một hướng hoặc tự gõ chủ đề, chọn ngôn ngữ video rồi bấm Tạo kịch bản: AI viết theo đúng công thức đó nhưng lời và hình hoàn toàn mới, không chép nội dung video gốc nên không bị tính là đăng lại. Cần khoá Gemini. AI xem tối đa 20 phút đầu (file tải lên 15 phút); file chỉ dùng để phân tích rồi xoá.
+
+### Nhiều chức năng quá, người mới nên bắt đầu từ đâu?
+
+Bật Chế độ gọn ở góc dưới thanh bên trái: thanh bên chỉ còn các mục chính (Tổng quan, Thư viện, Tài khoản và kết nối, Kho AI miễn phí, Đạo diễn AI, Tạo video hàng loạt, Kênh tự chạy) cùng xưởng hợp với loại nội dung bạn chọn lúc thiết lập lần đầu, ví dụ Phật pháp và Đạo lý. Tắt công tắc là hiện lại đủ các mục. Cách nhanh nhất để ra video đầu tiên: gõ một câu ý tưởng vào ô Tạo nhanh ở trang Tổng quan rồi bấm Tạo video.
+
 ### Kết nối nhiều kênh YouTube, nhiều email được không?
 
 Được (từ bản 1.7.4). Vào Tài khoản và kết nối, mục Kênh YouTube, bấm Thêm kênh khác rồi chọn email Google khác trong cửa sổ đăng nhập (hoặc chọn kênh khác của cùng email). Nếu app OAuth còn ở chế độ Thử nghiệm, email đó phải có trong mục Test users. Một kênh được đặt làm mặc định; lúc đăng bài và trong Kênh tự chạy bạn chọn kênh nào nhận bài. Các kênh dùng chung một khoá OAuth thì dùng chung hạn mức đăng mỗi ngày của khoá đó.
 
 ### Muốn giọng nữ trầm cho bài giảng Phật pháp, đạo lý?
 
-Chọn một giọng nữ (Hoài My, giọng VieNeu nữ, giọng Gemini nữ…), rồi trong ô Cảm xúc giọng đọc kéo Độ trầm của giọng về -2 (hoặc bấm Dùng giọng nữ trầm). Có ở Phật pháp & Đạo lý, Voice Studio, Lồng tiếng video và cài đặt giọng của từng video. Hạ quá -3 nghe dễ méo. Muốn thêm cảm xúc thật thì dùng giọng Gemini với cảm xúc Giảng pháp trầm ấm.
+Chọn một giọng nữ (Hoài My, giọng VieNeu nữ, giọng Gemini nữ…), rồi trong ô Cảm xúc giọng đọc kéo Độ trầm của giọng về -2 (hoặc bấm Dùng giọng nữ trầm). Có ở Phật pháp & Đạo lý, Voice Studio, Lồng tiếng video, Đạo diễn AI, Tạo video hàng loạt và cài đặt giọng của từng video; ô Tạo nhanh ở Tổng quan có sẵn lựa chọn Trầm ấm, giọng hạ thấp. Hạ quá -3 nghe dễ méo. Muốn thêm cảm xúc thật thì dùng giọng Gemini với cảm xúc Giảng pháp trầm ấm.
 
 ### Làm sao để nhân vật giống nhau giữa các cảnh?
 
