@@ -2,7 +2,7 @@
 
 iCast Pro biến một câu ý tưởng, một bài báo hay cả cuốn truyện thành **video hoàn chỉnh**: AI viết kịch bản, vẽ hình,
 đọc giọng Việt, thêm phụ đề và nhạc nền. Làm thêm được video và ảnh hàng loạt bằng **tài khoản Muse** và **tài khoản
-Google Flow** của chính bạn, nhiều tài khoản chạy cùng lúc. Phần mềm chạy ngay trên máy bạn, **miễn phí**.
+Google Flow** của chính bạn, nhiều tài khoản chạy cùng lúc. Phần mềm chạy ngay trên máy bạn, **dùng AI miễn phí**.
 
 ![Trang Tổng quan của iCast Pro](anh/tong-quan.jpg)
 
@@ -10,7 +10,7 @@ Google Flow** của chính bạn, nhiều tài khoản chạy cùng lúc. Phần
 
 | Máy của bạn | Tải bộ cài |
 |---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.3** |
+| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.4** |
 | 🍏 **Mac chip Intel** (macOS 12 trở lên) | [**⬇️ Tải iCast Pro cho Mac Intel**](https://github.com/dienmoc86/icast-download/releases/download/v1.7.3-mac/iCast-Pro-Mac-Intel.dmg) · .dmg · 55 MB · bản 1.7.3 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 | 🍎 **Mac chip Apple** (M1, M2, M3…) | [**⬇️ Tải iCast Pro cho Mac**](https://github.com/dienmoc86/icast-download/releases/download/v1.7.3-mac/iCast-Pro-Mac-Intel.dmg) · .dmg · 55 MB · bản 1.7.3 — chung một file với Mac Intel (chạy mọi máy Mac) · cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 
@@ -56,6 +56,16 @@ trên màn hình Kích hoạt của **chính máy này**. Hạn dùng xem ở *C
    làm video AI chuyển động thật mà không tốn tiền API.
 
 Trong app có trang **Hướng dẫn** (thanh bên trái) giải thích từng xưởng và câu hỏi thường gặp.
+
+## Có gì mới ở bản 1.7.4 (08/12/2026)
+
+- **Sửa lỗi: chọn giọng tiếng Anh mà video vẫn ra tiếng Việt** — video làm bằng thứ tiếng khác giờ luôn được đọc bằng giọng
+  đúng thứ tiếng đó, kể cả giọng dự phòng; đổi giọng người kể là cả video đổi theo. *Đạo diễn AI* có thêm ô *Ngôn ngữ video*,
+  và iCast nhắc ngay dưới ô chọn giọng khi giọng không hợp với ngôn ngữ của video.
+- **Giọng nữ trầm, chỉnh độ trầm cho mọi giọng** — thanh *Độ trầm của giọng* trong phần *Cảm xúc giọng đọc* hạ giọng xuống
+  từng nửa cung mà không đổi tốc độ đọc, hợp với *Phật pháp & Đạo lý*. Đang chọn giọng nữ thì bấm **Dùng giọng nữ trầm** là xong.
+- **Nhiều kênh YouTube, nhiều email** — *Tài khoản & kết nối → Kênh YouTube*: thêm được nhiều kênh từ nhiều email Google và
+  đặt kênh mặc định. Mỗi *Kênh tự chạy* chọn đăng lên kênh nào; video đăng lên YouTube được khai đúng ngôn ngữ của video.
 
 ## Có gì mới ở bản 1.7.3 (04/12/2026)
 

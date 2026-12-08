@@ -323,11 +323,19 @@ Giọng biểu cảm là 30 giọng Gemini của Google: đọc vui, buồn, th�
 
 ### Làm video tiếng Anh, Nhật, Hàn… thế nào?
 
-Ở ô Tạo nhanh trang Tổng quan, Tạo video hàng loạt và Kênh tự chạy có ô Ngôn ngữ video. Chọn ngôn ngữ ở đó thì AI viết lời, tiêu đề, phụ đề bằng ngôn ngữ ấy và giọng đọc tự đổi sang giọng bản xứ; ý tưởng bạn vẫn gõ tiếng Việt được. Chỉ đổi giọng đọc sang giọng tiếng Anh mà không chọn ngôn ngữ thì lời vẫn là tiếng Việt. Gói đăng bài cũng viết theo ngôn ngữ của video.
+Ở ô Tạo nhanh trang Tổng quan, Tạo video hàng loạt, Kênh tự chạy và Đạo diễn AI có ô Ngôn ngữ video. Chọn ngôn ngữ ở đó thì AI viết lời, tiêu đề, phụ đề bằng ngôn ngữ ấy và giọng đọc tự đổi sang giọng bản xứ; ý tưởng bạn vẫn gõ tiếng Việt được. Chỉ đổi giọng đọc sang giọng tiếng Anh mà không chọn ngôn ngữ thì lời vẫn là tiếng Việt (giọng đa ngữ đọc được cả tiếng Việt) — iCast nhắc ngay dưới ô giọng, bấm Làm video bằng tiếng Anh để đổi. Gói đăng bài và YouTube cũng ghi đúng ngôn ngữ của video.
 
 ### Kết nối nhiều Trang Facebook được không?
 
 Được. Vào Tài khoản và kết nối, mục Facebook: dán một mã truy cập người dùng và để trống ô ID Trang, iCast thêm mọi Trang bạn đang quản lý. Muốn thêm Trang của tài khoản Facebook khác thì bấm Thêm Trang khác và dán mã của tài khoản đó. Một Trang được đặt làm mặc định; lúc đăng bài và trong Kênh tự chạy bạn chọn Trang nào nhận bài.
+
+### Kết nối nhiều kênh YouTube, nhiều email được không?
+
+Được (từ bản 1.7.4). Vào Tài khoản và kết nối, mục Kênh YouTube, bấm Thêm kênh khác rồi chọn email Google khác trong cửa sổ đăng nhập (hoặc chọn kênh khác của cùng email). Nếu app OAuth còn ở chế độ Thử nghiệm, email đó phải có trong mục Test users. Một kênh được đặt làm mặc định; lúc đăng bài và trong Kênh tự chạy bạn chọn kênh nào nhận bài. Các kênh dùng chung một khoá OAuth thì dùng chung hạn mức đăng mỗi ngày của khoá đó.
+
+### Muốn giọng nữ trầm cho bài giảng Phật pháp, đạo lý?
+
+Chọn một giọng nữ (Hoài My, giọng VieNeu nữ, giọng Gemini nữ…), rồi trong ô Cảm xúc giọng đọc kéo Độ trầm của giọng về -2 (hoặc bấm Dùng giọng nữ trầm). Có ở Phật pháp & Đạo lý, Voice Studio, Lồng tiếng video và cài đặt giọng của từng video. Hạ quá -3 nghe dễ méo. Muốn thêm cảm xúc thật thì dùng giọng Gemini với cảm xúc Giảng pháp trầm ấm.
 
 ### Làm sao để nhân vật giống nhau giữa các cảnh?
 
