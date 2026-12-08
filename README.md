@@ -12,7 +12,7 @@ Google Flow** của chính bạn, nhiều tài khoản chạy cùng lúc. Phần
 |---|---|
 | 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.4** |
 | 🍏 **Mac chip Intel** (macOS 12 trở lên) | [**⬇️ Tải iCast Pro cho Mac Intel**](https://github.com/dienmoc86/icast-download/releases/download/v1.7.3-mac/iCast-Pro-Mac-Intel.dmg) · .dmg · 55 MB · bản 1.7.3 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
-| 🍎 **Mac chip Apple** (M1, M2, M3…) | [**⬇️ Tải iCast Pro cho Mac**](https://github.com/dienmoc86/icast-download/releases/download/v1.7.3-mac/iCast-Pro-Mac-Intel.dmg) · .dmg · 55 MB · bản 1.7.3 — chung một file với Mac Intel (chạy mọi máy Mac) · cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
+| 🍎 **Mac chip Apple** (M1, M2, M3, M4… · macOS 14 trở lên) | [**⬇️ Tải iCast Pro cho Mac chip Apple**](https://github.com/dienmoc86/icast-download/releases/download/v1.7.4-mac/iCast-Pro-Mac-Apple.dmg) · .dmg · 45 MB · bản 1.7.4 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 
 📖 **Hướng dẫn dùng từng xưởng:** [HUONG-DAN.md](HUONG-DAN.md) · Bản Word để in: tải `Huong-dan-su-dung-iCast-Windows.docx` ở mục
 [Releases](https://github.com/dienmoc86/icast-download/releases/latest).

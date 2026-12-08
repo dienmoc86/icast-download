@@ -1,4 +1,4 @@
-# iCast Pro cho Mac chip Intel — cài đặt & cập nhật
+# iCast Pro cho Mac — cài đặt & cập nhật
 
 [← Về trang tải iCast Pro](README.md)
 
@@ -9,24 +9,27 @@ lồng tiếng Việt, hình ảnh và phụ đề. Dữ liệu của bạn nằ
 
 | Máy của bạn | Tải |
 |---|---|
-| **Mac chip Intel** (macOS 12 trở lên) | **[iCast-Pro-Mac-Intel.dmg](https://github.com/dienmoc86/icast-download/releases/download/v1.3.0/iCast-Pro-Mac-Intel.dmg)** (43 MB) — hoặc bản [.zip](https://github.com/dienmoc86/icast-download/releases/download/v1.3.0/iCast-Pro-Mac-Intel.zip) |
-| Mac chip Apple (M1, M2, M3…) | Bản ở trang này **không chạy** trên chip Apple — hỏi người gửi iCast Pro cho bạn để lấy bản dành cho chip Apple. |
+| **Mac chip Apple** (M1, M2, M3, M4… · macOS 14 trở lên) | **[iCast-Pro-Mac-Apple.dmg](https://github.com/dienmoc86/icast-download/releases/download/v1.7.4-mac/iCast-Pro-Mac-Apple.dmg)** (45 MB) — hoặc bản [.zip](https://github.com/dienmoc86/icast-download/releases/download/v1.7.4-mac/iCast-Pro-Mac-Apple.zip) |
+| **Mac chip Intel** (macOS 12 trở lên) | **[iCast-Pro-Mac-Intel.dmg](https://github.com/dienmoc86/icast-download/releases/download/v1.7.3-mac/iCast-Pro-Mac-Intel.dmg)** (55 MB) — hoặc bản [.zip](https://github.com/dienmoc86/icast-download/releases/download/v1.7.3-mac/iCast-Pro-Mac-Intel.zip) |
 
-Bản Mac hiện có: **1.3.0** (26/11/2026) — [bản phát hành và mã kiểm tra SHA-256](https://github.com/dienmoc86/icast-download/releases/tag/v1.3.0). Bản Windows đã lên 1.5.2; bản Mac mới sẽ cập nhật ở đây sau.
+Bản Mac hiện có: **chip Apple 1.7.4** (08/12/2026, [bản phát hành và mã SHA-256](https://github.com/dienmoc86/icast-download/releases/tag/v1.7.4-mac)) ·
+**chip Intel 1.7.3** (08/12/2026, [bản phát hành và mã SHA-256](https://github.com/dienmoc86/icast-download/releases/tag/v1.7.3-mac)).
 
 > **Máy mình chip gì?** Bấm biểu tượng quả táo ở góc trái trên màn hình → **Giới thiệu về máy Mac này**
 > (About This Mac). Có dòng **Chip: Apple M…** là chip Apple; dòng **Bộ xử lý: … Intel …** là chip Intel.
 
 ## Yêu cầu
 
-- Mac chip Intel, macOS 12 (Monterey) trở lên. Riêng AI viết chạy ngay trên máy (Qwen) cần macOS 13.3 trở lên.
+- **Mac chip Apple:** macOS 14 (Sonoma) trở lên. Máy còn chạy macOS 12/13 hãy cập nhật macOS trước khi cài.
+- **Mac chip Intel:** macOS 12 (Monterey) trở lên. Riêng AI viết chạy ngay trên máy (Qwen) cần macOS 13.3 trở lên.
+- Tải **đúng bản theo chip** (xem cách kiểm tra chip ở trên): bản chip Apple không chạy trên Mac Intel.
 - Ổ đĩa còn trống khoảng 3 GB (cần thêm chỗ nếu tải các mô hình AI chạy trên máy).
 - Có Internet (để cài lần đầu và dùng các dịch vụ AI).
 - Tài khoản máy Mac có quyền quản trị (Administrator): trình cài có thể hỏi mật khẩu máy.
 
 ## Cài đặt (một lần, khoảng 10–30 phút)
 
-1. Bấm đúp file **iCast-Pro-Mac-Intel.dmg** vừa tải, rồi **kéo cả thư mục "iCast Pro"** vào biểu tượng
+1. Bấm đúp file .dmg vừa tải (**iCast-Pro-Mac-Apple.dmg** hoặc **iCast-Pro-Mac-Intel.dmg**), rồi **kéo cả thư mục "iCast Pro"** vào biểu tượng
    **Applications** bên cạnh. Đừng cài ngay trong cửa sổ .dmg.
 2. Mở **Applications → iCast Pro**, bấm đúp **"Cài đặt iCast Pro.app"**.
 3. Nếu macOS báo không mở được vì "nhà phát triển không xác định" hoặc "Apple không thể kiểm tra…",
