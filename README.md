@@ -10,7 +10,7 @@ Google Flow** của chính bạn, nhiều tài khoản chạy cùng lúc. Phần
 
 | Máy của bạn | Tải bộ cài |
 |---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.5** |
+| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.6** |
 | 🍏 **Mac chip Intel** (macOS 14 trở lên) | [**⬇️ Tải iCast Pro cho Mac Intel**](https://github.com/dienmoc86/icast-download/releases/download/v1.7.5-mac/iCast-Pro-Mac-Intel.dmg) · .dmg · 46 MB · bản 1.7.5 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 | 🍎 **Mac chip Apple** (M1, M2, M3, M4… · macOS 14 trở lên) | [**⬇️ Tải iCast Pro cho Mac chip Apple**](https://github.com/dienmoc86/icast-download/releases/download/v1.7.5-mac/iCast-Pro-Mac-Apple.dmg) · .dmg · 45 MB · bản 1.7.5 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 
@@ -56,6 +56,17 @@ trên màn hình Kích hoạt của **chính máy này**. Hạn dùng xem ở *C
    làm video AI chuyển động thật mà không tốn tiền API.
 
 Trong app có trang **Hướng dẫn** (thanh bên trái) giải thích từng xưởng và câu hỏi thường gặp.
+
+## Có gì mới ở bản 1.7.6 (09/12/2026)
+
+- **Chọn khung hình ở Đạo diễn AI** — ô *Khung hình*: 9:16 dọc, 16:9 ngang, 1:1 vuông (trước đây video nào cũng ra dọc).
+  *Video mẫu* tự chọn khung theo video gốc — Shorts ra dọc, video YouTube thường ra ngang — đổi lại được. Kết quả AI học
+  video mẫu được giữ lại khi chuyển sang trang khác rồi quay về.
+- **Kênh tự chạy đặt được cảm xúc giọng và tốc độ đọc** — bước *Phong cách & đăng* có thêm *Cảm xúc giọng đọc* (kể cả độ trầm,
+  nút «Dùng giọng nữ trầm») và *Tốc độ đọc*: đặt một lần, mọi video của kênh đọc đúng như vậy. *Tạo video hàng loạt* cũng có
+  thêm *Tốc độ đọc*. Kênh đã tạo trước đây vẫn đọc bình thường.
+- **Sửa lỗi** — kéo *Tốc độ đọc* ở Đạo diễn AI quá +99% thì bấm Tạo video bị báo lỗi; giờ nhận đủ khoảng của thanh kéo, từ -50%
+  đến +100%.
 
 ## Có gì mới ở bản 1.7.5 (09/12/2026)
 

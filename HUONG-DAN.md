@@ -331,7 +331,7 @@ Giọng biểu cảm là 30 giọng Gemini của Google: đọc vui, buồn, th�
 
 ### Học video kênh đối thủ rồi làm video mới (xào lại) thế nào?
 
-Vào Đạo diễn AI, chọn chế độ Video mẫu. Dán link video YouTube (video thường hoặc Shorts, để công khai) hoặc bấm Tải video lên với video TikTok, Facebook đã tải về máy, ghi thêm bạn muốn học gì rồi bấm Phân tích video. Khoảng 20 đến 60 giây, AI chỉ ra kiểu mở đầu giữ chân, bố cục từng đoạn kèm mốc thời gian, nhịp và phong cách, vì sao video hút người xem, chỗ còn yếu, và gợi ý 3 hướng làm video mới. Chọn một hướng hoặc tự gõ chủ đề, chọn ngôn ngữ video rồi bấm Tạo kịch bản: AI viết theo đúng công thức đó nhưng lời và hình hoàn toàn mới, không chép nội dung video gốc nên không bị tính là đăng lại. Cần khoá Gemini. AI xem tối đa 20 phút đầu (file tải lên 15 phút); file chỉ dùng để phân tích rồi xoá.
+Vào Đạo diễn AI, chọn chế độ Video mẫu. Dán link video YouTube (video thường hoặc Shorts, để công khai) hoặc bấm Tải video lên với video TikTok, Facebook đã tải về máy, ghi thêm bạn muốn học gì rồi bấm Phân tích video. Khoảng 20 đến 60 giây, AI chỉ ra kiểu mở đầu giữ chân, bố cục từng đoạn kèm mốc thời gian, nhịp và phong cách, vì sao video hút người xem, chỗ còn yếu, và gợi ý 3 hướng làm video mới. Chọn một hướng hoặc tự gõ chủ đề, chọn ngôn ngữ video rồi bấm Tạo kịch bản (khung hình tự đặt theo video mẫu: Shorts thì dọc 9:16, video thường thì ngang 16:9, đổi được): AI viết theo đúng công thức đó nhưng lời và hình hoàn toàn mới, không chép nội dung video gốc nên không bị tính là đăng lại. Cần khoá Gemini. AI xem tối đa 20 phút đầu (file tải lên 15 phút); file chỉ dùng để phân tích rồi xoá.
 
 ### Nhiều chức năng quá, người mới nên bắt đầu từ đâu?
 
@@ -343,7 +343,7 @@ Bật Chế độ gọn ở góc dưới thanh bên trái: thanh bên chỉ còn
 
 ### Muốn giọng nữ trầm cho bài giảng Phật pháp, đạo lý?
 
-Chọn một giọng nữ (Hoài My, giọng VieNeu nữ, giọng Gemini nữ…), rồi trong ô Cảm xúc giọng đọc kéo Độ trầm của giọng về -2 (hoặc bấm Dùng giọng nữ trầm). Có ở Phật pháp & Đạo lý, Voice Studio, Lồng tiếng video, Đạo diễn AI, Tạo video hàng loạt và cài đặt giọng của từng video; ô Tạo nhanh ở Tổng quan có sẵn lựa chọn Trầm ấm, giọng hạ thấp. Hạ quá -3 nghe dễ méo. Muốn thêm cảm xúc thật thì dùng giọng Gemini với cảm xúc Giảng pháp trầm ấm.
+Chọn một giọng nữ (Hoài My, giọng VieNeu nữ, giọng Gemini nữ…), rồi trong ô Cảm xúc giọng đọc kéo Độ trầm của giọng về -2 (hoặc bấm Dùng giọng nữ trầm). Có ở Phật pháp & Đạo lý, Voice Studio, Lồng tiếng video, Đạo diễn AI, Tạo video hàng loạt, Kênh tự chạy và cài đặt giọng của từng video; ô Tạo nhanh ở Tổng quan có sẵn lựa chọn Trầm ấm, giọng hạ thấp. Hạ quá -3 nghe dễ méo. Muốn thêm cảm xúc thật thì dùng giọng Gemini với cảm xúc Giảng pháp trầm ấm.
 
 ### Làm sao để nhân vật giống nhau giữa các cảnh?
 
