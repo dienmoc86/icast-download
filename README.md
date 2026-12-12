@@ -10,7 +10,7 @@ Google Flow** của chính bạn, nhiều tài khoản chạy cùng lúc. Phần
 
 | Máy của bạn | Tải bộ cài |
 |---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.7** |
+| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.8** |
 | 🍏 **Mac chip Intel** (macOS 14 trở lên) | [**⬇️ Tải iCast Pro cho Mac Intel**](https://github.com/dienmoc86/icast-download/releases/download/v1.7.5-mac/iCast-Pro-Mac-Intel.dmg) · .dmg · 46 MB · bản 1.7.5 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 | 🍎 **Mac chip Apple** (M1, M2, M3, M4… · macOS 14 trở lên) | [**⬇️ Tải iCast Pro cho Mac chip Apple**](https://github.com/dienmoc86/icast-download/releases/download/v1.7.5-mac/iCast-Pro-Mac-Apple.dmg) · .dmg · 45 MB · bản 1.7.5 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 
@@ -56,6 +56,11 @@ trên màn hình Kích hoạt của **chính máy này**. Hạn dùng xem ở *C
    làm video AI chuyển động thật mà không tốn tiền API.
 
 Trong app có trang **Hướng dẫn** (thanh bên trái) giải thích từng xưởng và câu hỏi thường gặp.
+
+## Có gì mới ở bản 1.7.8 (12/12/2026)
+
+- **Xem ngay bạn đang dùng bản iCast nào** — số phiên bản hiện ngay dưới chữ iCast PRO ở góc trên bên trái, trang nào cũng
+  thấy; màn hình Kích hoạt và Chào mừng cũng có. Cần hỗ trợ thì báo kèm số này.
 
 ## Có gì mới ở bản 1.7.7 (12/12/2026)
 
@@ -201,6 +206,9 @@ Podcast · Audio Lab & phụ đề · Giọng đọc 70+ ngôn ngữ · Tạo �
 [HUONG-DAN.md](HUONG-DAN.md).
 
 ## Cập nhật bản mới
+
+Đang dùng bản nào: mở iCast, xem dòng *Phiên bản* ngay dưới chữ iCast PRO ở góc trên bên trái (từ bản 1.7.8; bản cũ hơn xem ở
+*Cài đặt → Giới thiệu & cà phê*).
 
 Tải bộ cài mới ở trên rồi **cài đè** lên bản cũ — bộ cài tự tắt iCast đang chạy. Video, dự án, khoá, tài khoản và key kích hoạt
 được giữ nguyên (dữ liệu nằm ở `%LOCALAPPDATA%\iCast\storage`, ngoài thư mục cài đặt). Muốn chắc ăn: trước khi cập nhật vào
