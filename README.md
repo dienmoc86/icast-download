@@ -10,7 +10,7 @@ Google Flow** của chính bạn, nhiều tài khoản chạy cùng lúc. Phần
 
 | Máy của bạn | Tải bộ cài |
 |---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.6** |
+| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.7** |
 | 🍏 **Mac chip Intel** (macOS 14 trở lên) | [**⬇️ Tải iCast Pro cho Mac Intel**](https://github.com/dienmoc86/icast-download/releases/download/v1.7.5-mac/iCast-Pro-Mac-Intel.dmg) · .dmg · 46 MB · bản 1.7.5 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 | 🍎 **Mac chip Apple** (M1, M2, M3, M4… · macOS 14 trở lên) | [**⬇️ Tải iCast Pro cho Mac chip Apple**](https://github.com/dienmoc86/icast-download/releases/download/v1.7.5-mac/iCast-Pro-Mac-Apple.dmg) · .dmg · 45 MB · bản 1.7.5 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 
@@ -56,6 +56,14 @@ trên màn hình Kích hoạt của **chính máy này**. Hạn dùng xem ở *C
    làm video AI chuyển động thật mà không tốn tiền API.
 
 Trong app có trang **Hướng dẫn** (thanh bên trái) giải thích từng xưởng và câu hỏi thường gặp.
+
+## Có gì mới ở bản 1.7.7 (12/12/2026)
+
+- **Sửa lỗi phụ đề to che gần hết màn hình khi lồng tiếng** — phụ đề tự co theo khung hình video, câu dài tự xuống dòng.
+  *Lồng tiếng video* có thêm ô **Cỡ chữ phụ đề**: Nhỏ, Vừa, To — chọn trước khi xuất.
+- **Sửa lỗi Muse làm ra video mà iCast báo lỗi, không trả video** — iCast không còn đọc nhầm danh sách việc cũ bên phải trang
+  Muse thành câu trả lời, chờ video lâu hơn, và tải lại trang xem kỹ trước khi báo lỗi. Bấm *Thử lại* thì iCast tìm video đã
+  làm trên đúng tài khoản đó trước, không có mới gửi yêu cầu mới — đỡ mất lượt.
 
 ## Có gì mới ở bản 1.7.6 (09/12/2026)
 

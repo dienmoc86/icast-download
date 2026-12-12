@@ -67,7 +67,7 @@ Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái).
 **Dùng khi:** Bạn có sẵn nhiều ý tưởng và muốn ra nhiều video cùng lúc.
 
 1. Gõ mỗi ý tưởng một dòng vào ô Prompt, hoặc bấm “Mẫu prompt” để chọn ý tưởng có sẵn.
-2. Chọn phong cách hình, giọng đọc, số cảnh, khung hình (dọc 9:16 cho TikTok, Reels) và “AI tạo hình”: miễn phí, Muse AI hoặc API trả phí.
+2. Chọn phong cách hình, giọng đọc, tốc độ đọc, cảm xúc giọng (kể cả độ trầm), số cảnh, khung hình (dọc 9:16 cho TikTok, Reels) và “AI tạo hình”: miễn phí, Muse AI hoặc API trả phí.
 3. Bấm “Tạo & chạy” — mỗi dòng thành một video trong hàng đợi ở giữa màn hình.
 4. Bấm vào một video để xem, tải về, tạo lại hoặc làm gói đăng bài.
 
@@ -123,9 +123,10 @@ Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái).
 **Dùng khi:** Bạn có một ý tưởng (hoặc một video mẫu đang hot) và muốn xem, sửa kịch bản trước khi dựng.
 
 1. Gõ ý tưởng, chọn một ý tưởng hot, chọn bài báo ở chế độ Tin tức, hoặc dán link video YouTube ở chế độ Video mẫu để AI học cách làm.
-2. Bấm viết kịch bản — AI chia thành các cảnh, mỗi cảnh có lời đọc và mô tả hình.
-3. Sửa, thêm, bớt cảnh tuỳ ý rồi chọn giọng đọc, tốc độ đọc và cảm xúc giọng.
-4. Bấm tạo video.
+2. Chọn khung hình: dọc 9:16 cho TikTok, Reels, Shorts; ngang 16:9 cho YouTube; vuông 1:1. Chế độ Video mẫu tự chọn theo video gốc.
+3. Bấm viết kịch bản — AI chia thành các cảnh, mỗi cảnh có lời đọc và mô tả hình.
+4. Sửa, thêm, bớt cảnh tuỳ ý rồi chọn giọng đọc, tốc độ đọc và cảm xúc giọng.
+5. Bấm tạo video.
 
 > 💡 Chế độ Tin tức giữ đúng nội dung bài báo và ghi nguồn, không bịa thêm. Chế độ Video mẫu chỉ học cách làm, lời và hình là sáng tác mới.
 
@@ -157,7 +158,7 @@ Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái).
 1. Tải video lên.
 2. Chọn cách viết lời: “AI dịch & lồng tiếng” (AI nghe lời gốc rồi dịch từng câu đúng mốc thời gian), “AI xem video, viết lời” (cho video không lời), hoặc “Tự gõ lời”.
 3. Xem lại và sửa từng câu, chọn giọng đọc; muốn giữ nhạc nền mà bỏ giọng cũ thì bật “Lọc bớt giọng gốc, giữ nhạc nền”.
-4. Bấm “Lồng tiếng và xuất video” — từng câu được đặt đúng chỗ, kèm phụ đề.
+4. Bấm “Lồng tiếng và xuất video” — từng câu được đặt đúng chỗ, kèm phụ đề. Phụ đề che hình thì chọn “Cỡ chữ phụ đề” Nhỏ (hoặc To cho dễ đọc), hay tắt “In phụ đề lên video”.
 
 > 💡 Lời càng gọn càng khớp hình; câu quá dài sẽ bị đọc nhanh. Lọc giọng gốc mất thêm khoảng 1–2 lần thời lượng video.
 
@@ -188,7 +189,7 @@ Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái).
 1. Bấm “Tạo kênh”, mô tả chủ đề và khán giả (bấm “AI gợi ý” để xem thử ý tưởng).
 2. Chọn nguồn ý tưởng (AI theo chủ đề, đang hot, tin tức, hoặc danh sách prompt của bạn).
 3. Đặt số video mỗi ngày, giờ đăng, ngày trong tuần.
-4. Chọn phong cách và nơi đăng (YouTube/Facebook cần kết nối ở Tài khoản & kết nối), rồi bật kênh.
+4. Ở bước Phong cách & đăng: chọn phong cách, giọng đọc, tốc độ đọc, cảm xúc giọng (muốn giọng nữ trầm thì bấm “Dùng giọng nữ trầm”) và nơi đăng (YouTube/Facebook cần kết nối ở Tài khoản & kết nối), rồi bật kênh.
 
 > 💡 Lịch chỉ chạy khi iCast đang mở — để máy bật, iCast tự làm trước giờ đăng khoảng 1 tiếng.
 
@@ -355,7 +356,7 @@ Vào Workflow, bấm AI dựng bảng, gõ một ý tưởng hoặc dán cả c�
 
 ### Lồng tiếng video sang ngôn ngữ khác, hoặc thuyết minh cho video không lời thế nào?
 
-Vào Lồng tiếng video, tải video lên rồi chọn cách viết lời. AI dịch và lồng tiếng: chọn ngôn ngữ đích, AI nghe lời gốc, dịch từng câu đúng mốc thời gian, bạn sửa lại từng câu được rồi bấm Lồng tiếng và xuất video; iCast đọc bằng giọng bản xứ, khớp từng câu vào đúng chỗ và gắn phụ đề. Bật Lọc bớt giọng gốc, giữ nhạc nền để AI tách lời nói cũ ra, chỉ còn nhạc và tiếng động; lần đầu tải bộ lọc 64 MB, bước lọc mất thêm khoảng một đến hai lần thời lượng video, máy yếu thì lâu hơn; nhạc nền có người hát thì phần hát cũng bị lọc. AI xem video, viết lời: dành cho video không có lời, AI nhìn hình rồi viết lời thuyết minh theo ý bạn dặn. Video dịch dài tối đa 40 phút, video thuyết minh tối đa 20 phút. Cần khoá Gemini.
+Vào Lồng tiếng video, tải video lên rồi chọn cách viết lời. AI dịch và lồng tiếng: chọn ngôn ngữ đích, AI nghe lời gốc, dịch từng câu đúng mốc thời gian, bạn sửa lại từng câu được rồi bấm Lồng tiếng và xuất video; iCast đọc bằng giọng bản xứ, khớp từng câu vào đúng chỗ và gắn phụ đề. Bật Lọc bớt giọng gốc, giữ nhạc nền để AI tách lời nói cũ ra, chỉ còn nhạc và tiếng động; lần đầu tải bộ lọc 64 MB, bước lọc mất thêm khoảng một đến hai lần thời lượng video, máy yếu thì lâu hơn; nhạc nền có người hát thì phần hát cũng bị lọc. AI xem video, viết lời: dành cho video không có lời, AI nhìn hình rồi viết lời thuyết minh theo ý bạn dặn. Phụ đề tự co theo khung hình video; thấy chữ che hình thì chọn Cỡ chữ phụ đề Nhỏ trước khi xuất, hoặc tắt In phụ đề lên video. Video dịch dài tối đa 40 phút, video thuyết minh tối đa 20 phút. Cần khoá Gemini.
 
 ### Đọc hội thoại nhiều người, mỗi người một giọng thế nào?
 
