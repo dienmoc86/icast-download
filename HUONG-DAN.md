@@ -2,7 +2,7 @@
 
 [← Về trang tải iCast Pro](README.md) · Cài đặt & kích hoạt trên Windows: xem [README](README.md#cài-đặt-trên-windows) · Mac (chip Apple và chip Intel): [HUONG-DAN-MAC.md](HUONG-DAN-MAC.md)
 
-Viết theo bản **1.7.9** (12/12/2026). Đang dùng bản nào: xem dòng *Phiên bản* dưới chữ iCast PRO ở góc trên bên trái.
+Viết theo bản **1.8.0** (12/12/2026). Đang dùng bản nào: xem dòng *Phiên bản* dưới chữ iCast PRO ở góc trên bên trái.
 
 Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái). Mỗi xưởng có: dùng khi nào, các bước, và mẹo.
 

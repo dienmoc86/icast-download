@@ -10,7 +10,7 @@ Google Flow** của chính bạn, nhiều tài khoản chạy cùng lúc. Phần
 
 | Máy của bạn | Tải bộ cài |
 |---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.9** |
+| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.8.0** |
 | 🍏 **Mac chip Intel** (macOS 14 trở lên) | [**⬇️ Tải iCast Pro cho Mac Intel**](https://github.com/dienmoc86/icast-download/releases/download/v1.7.9-mac/iCast-Pro-Mac-Intel.dmg) · .dmg · khoảng 360 MB, gói sẵn mọi thứ · bản 1.7.9 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 | 🍎 **Mac chip Apple** (M1, M2, M3, M4… · macOS 14 trở lên) | [**⬇️ Tải iCast Pro cho Mac chip Apple**](https://github.com/dienmoc86/icast-download/releases/download/v1.7.9-mac/iCast-Pro-Mac-Apple.dmg) · .dmg · 45 MB · bản 1.7.9 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 
@@ -56,6 +56,13 @@ trên màn hình Kích hoạt của **chính máy này**. Hạn dùng xem ở *C
    làm video AI chuyển động thật mà không tốn tiền API.
 
 Trong app có trang **Hướng dẫn** (thanh bên trái) giải thích từng xưởng và câu hỏi thường gặp.
+
+## Có gì mới ở bản 1.8.0 cho Windows (12/12/2026)
+
+- **Hàng đợi ở Muse Studio và Tạo video hàng loạt hết chật** — ô tìm kiếm của Muse Studio không còn đè sang cột *Chi tiết kết quả*;
+  bộ lọc *Tất cả, Đang chạy, Nháp, Hoàn tất, Lỗi* luôn hiện đủ, màn hình laptop cũng không phải vuốt ngang mới thấy.
+- **Hướng dẫn viết lại theo đúng bản đang dùng** — file Word kèm bộ cài có đủ mọi xưởng, các bước bật VPN, gán proxy hàng loạt và
+  cập nhật bản mới; trang *Hướng dẫn* trong iCast thêm bước *Mạng và trình duyệt* cho tài khoản Muse.
 
 ## Có gì mới ở bản 1.7.9 (12/12/2026)
 
