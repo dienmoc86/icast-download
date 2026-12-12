@@ -9,8 +9,8 @@ lồng tiếng Việt, hình ảnh và phụ đề. Dữ liệu của bạn nằ
 
 | Máy của bạn | Tải |
 |---|---|
-| **Mac chip Apple** (M1, M2, M3, M4… · macOS 14 trở lên) | **[iCast-Pro-Mac-Apple.dmg](https://github.com/dienmoc86/icast-download/releases/download/v1.7.9-mac/iCast-Pro-Mac-Apple.dmg)** (46 MB) — hoặc bản [.zip](https://github.com/dienmoc86/icast-download/releases/download/v1.7.9-mac/iCast-Pro-Mac-Apple.zip) |
-| **Mac chip Intel** (macOS 14 trở lên) | **[iCast-Pro-Mac-Intel.dmg](https://github.com/dienmoc86/icast-download/releases/download/v1.7.9-mac/iCast-Pro-Mac-Intel.dmg)** (47 MB) — hoặc bản [.zip](https://github.com/dienmoc86/icast-download/releases/download/v1.7.9-mac/iCast-Pro-Mac-Intel.zip) |
+| **Mac chip Apple** (M1, M2, M3, M4… · macOS 14 trở lên) | **[iCast-Pro-Mac-Apple.dmg](https://github.com/dienmoc86/icast-download/releases/download/v1.7.9-mac/iCast-Pro-Mac-Apple.dmg)** (45 MB) — hoặc bản [.zip](https://github.com/dienmoc86/icast-download/releases/download/v1.7.9-mac/iCast-Pro-Mac-Apple.zip) |
+| **Mac chip Intel** (macOS 14 trở lên) | **[iCast-Pro-Mac-Intel.dmg](https://github.com/dienmoc86/icast-download/releases/download/v1.7.9-mac/iCast-Pro-Mac-Intel.dmg)** (khoảng 360 MB, đã gói sẵn mọi thứ) |
 
 Bản Mac hiện có: **1.7.9** cho cả chip Apple và chip Intel (12/12/2026) —
 [bản phát hành và mã kiểm tra SHA-256](https://github.com/dienmoc86/icast-download/releases/tag/v1.7.9-mac).
@@ -20,17 +20,39 @@ Bản Mac hiện có: **1.7.9** cho cả chip Apple và chip Intel (12/12/2026) 
 
 ## Yêu cầu
 
-- **Mac chip Apple:** macOS 14 (Sonoma) trở lên. Máy còn chạy macOS 12/13 hãy cập nhật macOS trước khi cài.
-- **Mac chip Intel:** macOS 14 (Sonoma) trở lên. Máy chạy macOS 13 có thể phải tự dựng thêm thư viện (rất lâu,
-  chưa chắc thành công); macOS 12 trở xuống không cài được — hãy cập nhật macOS trước.
+- **Mac chip Apple:** macOS 14 (Sonoma) trở lên, nên dùng **macOS 15 trở lên**. Máy macOS 14 chưa có sẵn ffmpeg và Node.js
+  thì trình cài phải tự dựng hai phần này, có thể mất hàng giờ — cập nhật macOS trước sẽ nhanh hơn nhiều.
+- **Mac chip Intel:** macOS 14 (Sonoma) trở lên. macOS 13 trở xuống không dùng được — hãy cập nhật macOS trước.
 - Tải **đúng bản theo chip** (xem cách kiểm tra chip ở trên): bản chip Apple không chạy trên Mac Intel.
-- Ổ đĩa còn trống khoảng 3 GB (cần thêm chỗ nếu tải các mô hình AI chạy trên máy).
-- Có Internet (để cài lần đầu và dùng các dịch vụ AI).
-- Tài khoản máy Mac có quyền quản trị (Administrator): trình cài có thể hỏi mật khẩu máy.
+- Ổ đĩa còn trống khoảng 3 GB với chip Apple, 5 GB với chip Intel (cần thêm chỗ nếu tải các mô hình AI chạy trên máy).
+- Có Internet để dùng các dịch vụ AI (chip Apple cần cả lúc cài lần đầu).
+- Tài khoản máy Mac có quyền quản trị (Administrator): máy có thể hỏi mật khẩu lúc cài hoặc mở lần đầu.
 
-## Cài đặt (một lần, khoảng 10–30 phút)
+## Cài trên Mac chip Intel (khoảng 2 phút)
 
-1. Bấm đúp file .dmg vừa tải (**iCast-Pro-Mac-Apple.dmg** hoặc **iCast-Pro-Mac-Intel.dmg**), rồi **kéo cả thư mục "iCast Pro"** vào biểu tượng
+Bản Intel gói sẵn Python, Node.js và ffmpeg: không cần Homebrew, không có cửa sổ Terminal.
+
+1. Bấm đúp file **iCast-Pro-Mac-Intel.dmg**, kéo biểu tượng **iCast Pro** vào **Applications** bên cạnh, chờ chép xong.
+   Đừng mở ngay trong cửa sổ .dmg.
+2. Mở **Applications**, bấm đúp **iCast Pro**. Lần đầu macOS sẽ chặn để hỏi lại:
+   - **macOS 14:** bấm chuột phải (hoặc giữ Control rồi bấm) vào iCast Pro → **Mở** → bấm **Mở** lần nữa.
+   - **macOS 15 trở lên:** bấm **Xong**, rồi vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, kéo xuống dưới cùng bấm
+     **"Vẫn mở" (Open Anyway)** → nhập mật khẩu máy → **Vẫn mở**.
+3. Chờ 20–60 giây, iCast Pro tự mở cửa sổ. Làm tiếp phần [Kích hoạt](#kích-hoạt-một-lần-cho-mỗi-máy--miễn-phí) bên dưới.
+
+**Tắt hẳn:** mở iCast Pro lần nữa → bấm **Tắt iCast Pro**.
+
+**Đang dùng bản Intel cũ** (dạng thư mục, có "Cài đặt iCast Pro.app" bên trong):
+
+1. Mở thư mục cũ, bấm đúp **Tắt iCast Pro.app**. Phải tắt trước, nếu không máy sẽ mở lại bản cũ.
+2. Cài bản mới như trên. Dự án, video và key tự hiện lại, **không cần key mới**.
+3. Thấy đủ dự án rồi hãy bỏ thư mục cũ vào Thùng rác.
+
+Những lần cập nhật sau: tắt iCast Pro, kéo bản mới vào Applications, bấm **Thay thế (Replace)**.
+
+## Cài trên Mac chip Apple (một lần, khoảng 10–30 phút)
+
+1. Bấm đúp file **iCast-Pro-Mac-Apple.dmg** vừa tải, rồi **kéo cả thư mục "iCast Pro"** vào biểu tượng
    **Applications** bên cạnh. Đừng cài ngay trong cửa sổ .dmg.
 2. Mở **Applications → iCast Pro**, bấm đúp **"Cài đặt iCast Pro.app"**.
 3. Nếu macOS báo không mở được vì "nhà phát triển không xác định" hoặc "Apple không thể kiểm tra…",
@@ -39,7 +61,6 @@ Bản Mac hiện có: **1.7.9** cho cả chip Apple và chip Intel (12/12/2026) 
      bấm **Mở** lần nữa.
    - **Cách 2** (macOS 15 trở lên thường phải dùng cách này): **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**
      → kéo xuống dưới cùng, bấm **"Vẫn mở" (Open Anyway)** → nhập mật khẩu máy → **Mở**.
-     macOS 12: **Tuỳ chọn hệ thống → Bảo mật & Quyền riêng tư → Cài đặt chung → "Vẫn mở"**.
 4. Nếu macOS hỏi "Cài đặt iCast Pro" muốn điều khiển "Terminal" → bấm **OK**.
 5. Một cửa sổ Terminal (toàn chữ) hiện ra và tự cài mọi thứ. **Đừng đóng** cho tới khi thấy chữ **HOÀN TẤT**.
    - Khi hỏi mật khẩu (Password): gõ **mật khẩu đăng nhập máy Mac** rồi bấm Enter. Lúc gõ **không hiện ký tự
@@ -67,11 +88,13 @@ iCast Pro hướng dẫn ngay trên màn hình: vào <https://aistudio.google.co
 ## Dùng hằng ngày
 
 - **Mở:** bấm đúp **iCast Pro.app** (nên kéo nó xuống thanh Dock).
-- **Tắt hẳn:** bấm đúp **Tắt iCast Pro.app**. Đóng cửa sổ thì iCast Pro vẫn chạy ngầm để làm nốt video đang dựng.
+- **Tắt hẳn:** chip Apple bấm đúp **Tắt iCast Pro.app**; chip Intel mở iCast Pro lần nữa rồi bấm **Tắt iCast Pro**. Đóng cửa sổ thì iCast Pro vẫn chạy ngầm để làm nốt video đang dựng.
 - **Mô hình AI chạy trên máy** (giọng đọc VieNeu, chép lời, xoá nền, AI viết): vào **Cài đặt → Mô hình AI chạy
   trên máy**; mỗi mô hình tự tải khi dùng lần đầu.
 
-## Cập nhật bản mới
+## Cập nhật bản mới (chip Apple)
+
+Chip Intel: xem phần *Cài trên Mac chip Intel* ở trên.
 
 Dữ liệu nằm **ngoài** thư mục iCast Pro (`~/Library/Application Support/iCast`), nên cập nhật không mất video,
 dự án, khoá hay key kích hoạt:
@@ -86,9 +109,10 @@ Muốn chắc ăn: trước khi cập nhật, vào **Cài đặt → Dữ liệu
 
 ## Gặp lỗi?
 
-- Cách sửa hiệu quả nhất: bấm đúp lại **Cài đặt iCast Pro.app**. Trình cài chỉ làm phần còn thiếu, **không xoá**
+- **Chip Intel:** tắt iCast Pro rồi mở lại. Vẫn lỗi thì kéo lại iCast Pro từ file .dmg vào Applications, bấm **Thay thế**.
+- **Chip Apple:** cách sửa hiệu quả nhất là bấm đúp lại **Cài đặt iCast Pro.app**. Trình cài chỉ làm phần còn thiếu, **không xoá**
   dữ liệu của bạn.
-- iCast Pro không mở hoặc ra trang trắng: bấm **Tắt iCast Pro.app**, đợi vài giây rồi mở lại **iCast Pro.app**.
+- iCast Pro không mở hoặc ra trang trắng: tắt hẳn (xem *Dùng hằng ngày*), đợi vài giây rồi mở lại **iCast Pro.app**.
 - Báo "key dành cho máy khác": gửi cho bot mã máy đang hiện trên màn hình Kích hoạt của **chính máy này**.
 - Cần người xem giúp: trong iCast Pro vào **Cài đặt → Dữ liệu & sao lưu → "Xuất gói hỗ trợ"**, rồi gửi file
   `iCast-ho-tro-….zip` (trong thư mục Tải về) cho người đã gửi iCast Pro cho bạn. Khoá trong đó đã được che.
