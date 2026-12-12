@@ -1,6 +1,8 @@
 # Hướng dẫn dùng iCast Pro
 
-[← Về trang tải iCast Pro](README.md) · Cài đặt & kích hoạt trên Windows: xem [README](README.md#cài-đặt-trên-windows) · Mac chip Intel: [HUONG-DAN-MAC.md](HUONG-DAN-MAC.md)
+[← Về trang tải iCast Pro](README.md) · Cài đặt & kích hoạt trên Windows: xem [README](README.md#cài-đặt-trên-windows) · Mac (chip Apple và chip Intel): [HUONG-DAN-MAC.md](HUONG-DAN-MAC.md)
+
+Viết theo bản **1.7.9** (12/12/2026). Đang dùng bản nào: xem dòng *Phiên bản* dưới chữ iCast PRO ở góc trên bên trái.
 
 Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái). Mỗi xưởng có: dùng khi nào, các bước, và mẹo.
 
@@ -48,6 +50,8 @@ Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái).
 2. Thêm ảnh tham chiếu vào từng ô riêng: Người mẫu, Sản phẩm, Bối cảnh, Phong cách (có ảnh nào thêm ảnh đó), dán mỗi dòng một prompt hoặc bấm AI gợi ý prompt, chọn tỉ lệ và số ảnh rồi bấm Bắt đầu.
 3. Muốn có video: bật “Tạo video từ ảnh” → “Tài khoản Google Flow”, chọn số giây, độ nét — ảnh vừa tạo làm khung mở đầu, Google làm clip có tiếng. Lô cũ thì bấm “Tạo video cả lô”.
 4. Tải ZIP cả lô (ảnh + video + prompt Veo 3), hoặc chọn Thư mục lưu để iCast chép thẳng vào máy.
+
+![Google Flow: bốn ô ảnh tham chiếu](anh/google-flow.jpg)
 
 > 💡 Clip 4 giây 720p tốn khoảng 12 tín dụng; video Google làm hỏng được hoàn tín dụng. Ô “Video làm cùng lúc” (2 là vừa) cho mỗi tài khoản làm vài video song song — lô nhanh gấp đôi. Dùng Gmail phụ: Google có thể tạm chặn khi làm quá dồn dập.
 
@@ -201,7 +205,8 @@ Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái).
 2. Ảnh nhanh, giữ đúng nhân vật: dán khoá Pollinations (khoảng 130 đ mỗi ảnh) — khỏi chờ 45 giây mỗi ảnh.
 3. Hugging Face (miễn phí, không cần thẻ): thêm mã truy cập để quay Phim nhân vật và Khớp khẩu hình.
 4. Thêm khoá Gemini từ nhiều tài khoản Google để không bị hết hạn mức miễn phí.
-5. YouTube: làm theo 5 bước tạo khoá OAuth rồi bấm “Kết nối YouTube”. Facebook: dán một mã truy cập là iCast thêm mọi Trang bạn quản lý, lúc đăng chọn Trang nào cũng được.
+5. Nhiều tài khoản Muse: mục Mạng và trình duyệt để bật VPN (file WireGuard .conf), dán danh sách proxy gán cho cả loạt tài khoản, chọn trình duyệt chạy Muse. Không bắt buộc, để nguyên thì Muse chạy bằng mạng của máy và trình duyệt iCast tự chọn.
+6. YouTube: làm theo 5 bước tạo khoá OAuth rồi bấm “Kết nối YouTube”. Facebook: dán một mã truy cập là iCast thêm mọi Trang bạn quản lý, lúc đăng chọn Trang nào cũng được.
 
 > 💡 Đã đặt hạn mức chi tiêu thì không bao giờ tiêu lố: vượt hạn mức, cảnh đó tự dùng bản miễn phí.
 
@@ -350,11 +355,29 @@ Chọn một giọng nữ (Hoài My, giọng VieNeu nữ, giọng Gemini nữ…
 
 Từ bản 1.7.9. Vào Tài khoản và kết nối, phần Muse, mục Mạng và trình duyệt có ba ô.
 
+![Mạng và trình duyệt của tài khoản Muse](anh/mang-trinh-duyet.jpg)
+
 - **VPN:** nạp file cấu hình WireGuard đuôi .conf của nhà cung cấp VPN bạn đang dùng rồi gạt công tắc, iCast nối ngay trong phần mềm, chỉ cửa sổ Muse đi qua, mạng của máy không đổi. VPN không nối được thì iCast giữ cửa sổ Muse lại chứ không tự cho ra mạng của máy.
 - **Proxy:** dán cả danh sách proxy, mỗi dòng một proxy, iCast chia lần lượt cho các tài khoản đã chọn rồi kiểm tra IP một lượt. Tài khoản có proxy riêng thì dùng proxy riêng, còn lại theo VPN hoặc proxy chung.
 - **Trình duyệt:** chọn Chrome, Edge, Brave, Cốc Cốc hay trình duyệt nhân Chromium khác trên máy, hoặc tải Chromium riêng của iCast. Mỗi tài khoản một hồ sơ riêng, không chung cookie với nhau. Đổi trình duyệt thì iCast chép phiên đăng nhập sang.
 
-iCast không bán VPN hay proxy, và Muse vẫn có thể chặn theo khu vực của tài khoản.
+**Bật VPN từng bước**
+
+1. Vào trang quản lý của nhà cung cấp VPN bạn đang dùng, chọn kiểu WireGuard, chọn nước Muse đã mở rồi tải file cấu hình (đuôi `.conf`).
+2. Trong iCast bấm ô **VPN** → **Chọn file .conf** → **Nạp cấu hình**.
+3. Gạt công tắc bật VPN. iCast nối, hỏi IP rồi báo nước ra mạng; không ra được thì không bật.
+
+**Gán proxy cho cả loạt tài khoản**
+
+1. Bấm ô **Proxy**, dán nguyên danh sách, mỗi dòng một proxy. Proxy SOCKS5 thì thêm `socks5://` ở đầu dòng.
+2. Tích các tài khoản cần gán rồi bấm **Gán cho … tài khoản**.
+3. Bấm **Kiểm tra IP**. Proxy nào hỏng báo ngay dưới tài khoản đó.
+
+![Gán proxy cho nhiều tài khoản Muse](anh/proxy-muse.jpg)
+
+Muốn đặt riêng cho một tài khoản: bấm **⋯** trên thẻ của nó, chọn **Mạng và trình duyệt riêng**.
+
+iCast không bán VPN hay proxy. Dùng chúng để vào dịch vụ chưa mở ở nước mình có thể trái điều khoản của Meta, và Muse vẫn có thể chặn theo khu vực của tài khoản. Nên làm thử một video trước khi chạy cả loạt.
 
 ### Làm sao để nhân vật giống nhau giữa các cảnh?
 

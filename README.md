@@ -69,6 +69,10 @@ Trong app có trang **Hướng dẫn** (thanh bên trái) giải thích từng x
 - **Google Flow có ô ảnh riêng cho sản phẩm** — ảnh tham chiếu tách thành bốn ô: *Người mẫu*, *Sản phẩm*, *Bối cảnh*,
   *Phong cách*; có ảnh nào thêm ảnh đó.
 
+![Mạng và trình duyệt của tài khoản Muse](anh/mang-trinh-duyet.jpg)
+
+Cách làm từng bước: [HUONG-DAN.md](HUONG-DAN.md#dùng-vpn-proxy-hoặc-trình-duyệt-riêng-cho-tài-khoản-muse-thế-nào).
+
 iCast không cung cấp VPN hay proxy. Dùng chúng để vào dịch vụ chưa mở ở nước mình có thể trái điều khoản của Meta, và Muse vẫn
 có thể chặn theo khu vực của tài khoản.
 
