@@ -10,7 +10,7 @@ Google Flow** của chính bạn, nhiều tài khoản chạy cùng lúc. Phần
 
 | Máy của bạn | Tải bộ cài |
 |---|---|
-| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.8** |
+| 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iCast Pro cho Windows**](https://github.com/dienmoc86/icast-download/releases/latest/download/iCast-Pro-Setup.exe) · iCast-Pro-Setup.exe · khoảng 360 MB · bản **1.7.9** |
 | 🍏 **Mac chip Intel** (macOS 14 trở lên) | [**⬇️ Tải iCast Pro cho Mac Intel**](https://github.com/dienmoc86/icast-download/releases/download/v1.7.9-mac/iCast-Pro-Mac-Intel.dmg) · .dmg · 47 MB · bản 1.7.9 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 | 🍎 **Mac chip Apple** (M1, M2, M3, M4… · macOS 14 trở lên) | [**⬇️ Tải iCast Pro cho Mac chip Apple**](https://github.com/dienmoc86/icast-download/releases/download/v1.7.9-mac/iCast-Pro-Mac-Apple.dmg) · .dmg · 46 MB · bản 1.7.9 — cách cài xem [Hướng dẫn cho Mac](HUONG-DAN-MAC.md) |
 
@@ -19,8 +19,8 @@ Google Flow** của chính bạn, nhiều tài khoản chạy cùng lúc. Phần
 Mọi phiên bản, ghi chú thay đổi và mã kiểm tra SHA-256: mục [Releases](https://github.com/dienmoc86/icast-download/releases).
 
 **Máy Windows cần có:** Windows 10/11 64-bit, ổ đĩa trống khoảng 4 GB, có Internet. Không cần cài Python, Node hay FFmpeg —
-bộ cài đã gói sẵn tất cả. Dùng Muse / Google Flow thì cần thêm [Google Chrome](https://www.google.com/chrome/) và nên có RAM 8 GB
-trở lên (mỗi tài khoản chạy cùng lúc là một cửa sổ Chrome).
+bộ cài đã gói sẵn tất cả. Dùng Muse / Google Flow thì cần thêm [Google Chrome](https://www.google.com/chrome/) (riêng Muse dùng được
+cả Edge, Brave, Cốc Cốc…) và nên có RAM 8 GB trở lên (mỗi tài khoản chạy cùng lúc là một cửa sổ trình duyệt).
 
 ## Cài đặt trên Windows
 
@@ -56,6 +56,21 @@ trên màn hình Kích hoạt của **chính máy này**. Hạn dùng xem ở *C
    làm video AI chuyển động thật mà không tốn tiền API.
 
 Trong app có trang **Hướng dẫn** (thanh bên trái) giải thích từng xưởng và câu hỏi thường gặp.
+
+## Có gì mới ở bản 1.7.9 (12/12/2026)
+
+- **VPN riêng cho cửa sổ Muse** — *Tài khoản & kết nối → Muse → Mạng và trình duyệt → VPN*: nạp file WireGuard (`.conf`) của nhà
+  cung cấp VPN bạn đang dùng rồi gạt công tắc. Chỉ cửa sổ Muse đi qua VPN, mạng của cả máy không đổi. VPN không nối được thì
+  iCast giữ cửa sổ Muse lại, không tự cho ra mạng của máy.
+- **Gán proxy cho nhiều tài khoản Muse một lượt** — dán cả danh sách proxy, iCast chia lần lượt cho các tài khoản đã chọn rồi
+  kiểm tra IP cả loạt; proxy nào hỏng báo ngay dưới tài khoản đó.
+- **Chọn trình duyệt chạy Muse** — Chrome, Edge, Brave, Cốc Cốc hay trình duyệt nhân Chromium khác trên máy, hoặc tải Chromium
+  riêng cho iCast (khoảng 215 MB, không cần cài). Mỗi tài khoản chọn riêng được, hồ sơ tách biệt.
+- **Google Flow có ô ảnh riêng cho sản phẩm** — ảnh tham chiếu tách thành bốn ô: *Người mẫu*, *Sản phẩm*, *Bối cảnh*,
+  *Phong cách*; có ảnh nào thêm ảnh đó.
+
+iCast không cung cấp VPN hay proxy. Dùng chúng để vào dịch vụ chưa mở ở nước mình có thể trái điều khoản của Meta, và Muse vẫn
+có thể chặn theo khu vực của tài khoản.
 
 ## Có gì mới ở bản 1.7.8 (12/12/2026)
 
@@ -167,13 +182,14 @@ Trong app có trang **Hướng dẫn** (thanh bên trái) giải thích từng x
 
 20 phong cách, mỗi dòng prompt ra một video; gắn ảnh nhân vật / sản phẩm bằng thẻ `@image1` hoặc tên tự đặt (`@luna`) để giữ đúng
 mặt, đúng sản phẩm. **Xưởng Skill** viết kịch bản dài 8–20 phút theo skill bạn nạp, duyệt từng ảnh rồi mới làm video, cuối cùng
-dựng phim có lời kể. Nhiều tài khoản Muse chạy song song, hết lượt tự chuyển tài khoản.
+dựng phim có lời kể. Nhiều tài khoản Muse chạy song song, hết lượt tự chuyển tài khoản; mỗi tài khoản đặt được proxy và trình duyệt
+riêng.
 
 ![Muse Studio](anh/muse-studio.jpg)
 
 ### Google Flow — ảnh + video hàng loạt bằng tài khoản Google
 
-Ảnh Nano Banana giữ người mẫu / sản phẩm theo ảnh tham chiếu, rồi biến ảnh thành clip có tiếng bằng tín dụng của tài khoản
+Ảnh Nano Banana giữ người mẫu, sản phẩm, bối cảnh theo từng ô ảnh tham chiếu riêng, rồi biến ảnh thành clip có tiếng bằng tín dụng của tài khoản
 Google. Tải cả lô thành ZIP hoặc chép thẳng vào thư mục trên máy.
 
 ![Google Flow](anh/google-flow.jpg)

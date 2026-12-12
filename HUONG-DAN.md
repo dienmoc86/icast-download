@@ -38,14 +38,14 @@ Nội dung giống trang **Hướng dẫn** ngay trong iCast (thanh bên trái).
 3. Bảng cảnh: “Vẽ ảnh” cho các cảnh → xem từng ảnh, Duyệt / Vẽ lại / Sửa prompt / Thay bằng ảnh của bạn. Chỉ ảnh đã duyệt mới được làm video.
 4. “Làm video” cho cảnh đã duyệt — video mở đầu đúng bằng ảnh đó. Xong bấm “Dựng phim có lời kể” để iCast đọc giọng, thêm phụ đề, nhạc nền.
 
-> 💡 Có nhiều tài khoản thì đặt “Chạy cùng lúc” 2–3 ở Tài khoản & kết nối: mỗi tài khoản một cửa sổ Chrome làm riêng, nhiều video cùng lúc (mỗi tài khoản vẫn làm từng yêu cầu một nên không chèn lệch cảnh; nên đặt proxy riêng cho từng tài khoản). Muse báo lỗi dịch vụ thì tự thử lại 2 lần. Hết lượt ở mọi tài khoản thì hàng đợi tự tạm dừng, giữ nguyên các mục.
+> 💡 Có nhiều tài khoản thì đặt “Chạy cùng lúc” 2–3 ở Tài khoản & kết nối: mỗi tài khoản một cửa sổ trình duyệt làm riêng, nhiều video cùng lúc (mỗi tài khoản vẫn làm từng yêu cầu một nên không chèn lệch cảnh). Muốn mỗi tài khoản một IP thì gán proxy ở mục Mạng và trình duyệt cũng tại đó. Muse báo lỗi dịch vụ thì tự thử lại 2 lần. Hết lượt ở mọi tài khoản thì hàng đợi tự tạm dừng, giữ nguyên các mục.
 
 ## Google Flow
 
 **Dùng khi:** Bạn có tài khoản Google (Gmail) và muốn làm ảnh, video hàng loạt bằng lượt / tín dụng của chính tài khoản đó — không tốn tiền API, nhiều tài khoản tự xoay vòng như Muse.
 
 1. Bấm nút tài khoản ở góc phải → “Thêm tài khoản (đăng nhập)”: iCast mở một cửa sổ Chrome riêng, bạn đăng nhập Google rồi bấm Kiểm tra. Thêm bao nhiêu tài khoản cũng được.
-2. Thêm ảnh tham chiếu (Chủ thể giữ người mẫu / sản phẩm, Bối cảnh, Phong cách), dán mỗi dòng một prompt hoặc bấm AI gợi ý prompt, chọn tỉ lệ và số ảnh rồi bấm Bắt đầu.
+2. Thêm ảnh tham chiếu vào từng ô riêng: Người mẫu, Sản phẩm, Bối cảnh, Phong cách (có ảnh nào thêm ảnh đó), dán mỗi dòng một prompt hoặc bấm AI gợi ý prompt, chọn tỉ lệ và số ảnh rồi bấm Bắt đầu.
 3. Muốn có video: bật “Tạo video từ ảnh” → “Tài khoản Google Flow”, chọn số giây, độ nét — ảnh vừa tạo làm khung mở đầu, Google làm clip có tiếng. Lô cũ thì bấm “Tạo video cả lô”.
 4. Tải ZIP cả lô (ảnh + video + prompt Veo 3), hoặc chọn Thư mục lưu để iCast chép thẳng vào máy.
 
@@ -345,6 +345,16 @@ Bật Chế độ gọn ở góc dưới thanh bên trái: thanh bên chỉ còn
 ### Muốn giọng nữ trầm cho bài giảng Phật pháp, đạo lý?
 
 Chọn một giọng nữ (Hoài My, giọng VieNeu nữ, giọng Gemini nữ…), rồi trong ô Cảm xúc giọng đọc kéo Độ trầm của giọng về -2 (hoặc bấm Dùng giọng nữ trầm). Có ở Phật pháp & Đạo lý, Voice Studio, Lồng tiếng video, Đạo diễn AI, Tạo video hàng loạt, Kênh tự chạy và cài đặt giọng của từng video; ô Tạo nhanh ở Tổng quan có sẵn lựa chọn Trầm ấm, giọng hạ thấp. Hạ quá -3 nghe dễ méo. Muốn thêm cảm xúc thật thì dùng giọng Gemini với cảm xúc Giảng pháp trầm ấm.
+
+### Dùng VPN, proxy hoặc trình duyệt riêng cho tài khoản Muse thế nào?
+
+Từ bản 1.7.9. Vào Tài khoản và kết nối, phần Muse, mục Mạng và trình duyệt có ba ô.
+
+- **VPN:** nạp file cấu hình WireGuard đuôi .conf của nhà cung cấp VPN bạn đang dùng rồi gạt công tắc, iCast nối ngay trong phần mềm, chỉ cửa sổ Muse đi qua, mạng của máy không đổi. VPN không nối được thì iCast giữ cửa sổ Muse lại chứ không tự cho ra mạng của máy.
+- **Proxy:** dán cả danh sách proxy, mỗi dòng một proxy, iCast chia lần lượt cho các tài khoản đã chọn rồi kiểm tra IP một lượt. Tài khoản có proxy riêng thì dùng proxy riêng, còn lại theo VPN hoặc proxy chung.
+- **Trình duyệt:** chọn Chrome, Edge, Brave, Cốc Cốc hay trình duyệt nhân Chromium khác trên máy, hoặc tải Chromium riêng của iCast. Mỗi tài khoản một hồ sơ riêng, không chung cookie với nhau. Đổi trình duyệt thì iCast chép phiên đăng nhập sang.
+
+iCast không bán VPN hay proxy, và Muse vẫn có thể chặn theo khu vực của tài khoản.
 
 ### Làm sao để nhân vật giống nhau giữa các cảnh?
 
