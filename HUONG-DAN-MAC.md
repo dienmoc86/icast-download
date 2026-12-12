@@ -9,11 +9,11 @@ lồng tiếng Việt, hình ảnh và phụ đề. Dữ liệu của bạn nằ
 
 | Máy của bạn | Tải |
 |---|---|
-| **Mac chip Apple** (M1, M2, M3, M4… · macOS 14 trở lên) | **[iCast-Pro-Mac-Apple.dmg](https://github.com/dienmoc86/icast-download/releases/download/v1.7.9-mac/iCast-Pro-Mac-Apple.dmg)** (45 MB) — hoặc bản [.zip](https://github.com/dienmoc86/icast-download/releases/download/v1.7.9-mac/iCast-Pro-Mac-Apple.zip) |
-| **Mac chip Intel** (macOS 14 trở lên) | **[iCast-Pro-Mac-Intel.dmg](https://github.com/dienmoc86/icast-download/releases/download/v1.7.9-mac/iCast-Pro-Mac-Intel.dmg)** (khoảng 360 MB, đã gói sẵn mọi thứ) |
+| **Mac chip Apple** (M1, M2, M3, M4… · macOS 14 trở lên) | **[iCast-Pro-Mac-Apple.dmg](https://github.com/dienmoc86/icast-download/releases/download/v1.8.0-mac/iCast-Pro-Mac-Apple.dmg)** (45 MB) — hoặc bản [.zip](https://github.com/dienmoc86/icast-download/releases/download/v1.8.0-mac/iCast-Pro-Mac-Apple.zip) |
+| **Mac chip Intel** (macOS 14 trở lên) | **[iCast-Pro-Mac-Intel.dmg](https://github.com/dienmoc86/icast-download/releases/download/v1.8.0-mac/iCast-Pro-Mac-Intel.dmg)** (khoảng 360 MB, đã gói sẵn mọi thứ) |
 
-Bản Mac hiện có: **1.7.9** cho cả chip Apple và chip Intel (12/12/2026) —
-[bản phát hành và mã kiểm tra SHA-256](https://github.com/dienmoc86/icast-download/releases/tag/v1.7.9-mac).
+Bản Mac hiện có: **1.8.0** cho cả chip Apple và chip Intel (12/12/2026) —
+[bản phát hành và mã kiểm tra SHA-256](https://github.com/dienmoc86/icast-download/releases/tag/v1.8.0-mac).
 
 > **Máy mình chip gì?** Bấm biểu tượng quả táo ở góc trái trên màn hình → **Giới thiệu về máy Mac này**
 > (About This Mac). Có dòng **Chip: Apple M…** là chip Apple; dòng **Bộ xử lý: … Intel …** là chip Intel.
